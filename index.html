@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>大甲拾光｜Dajia Heritage Zoom-In</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237DB8E8'/%3E%3Cpath d='M32 14c-8 0-13 6-13 13 0 9 13 23 13 23s13-14 13-23c0-7-5-13-13-13z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=0.1">
+</head>
+<body data-lang="both">
+<div id="stage"><div id="map"><img id="earth" src="assets/earth.jpg" alt=""></div><div id="pin"><i></i><b>大甲 Dajia</b></div><div id="street"></div><img id="hero" alt=""></div>
+<header id="top">
+  <div id="title"><span class="t1">大甲拾光</span><span class="t2">Dajia Heritage Zoom-In · 從地球飛進順天路・文武路的百年街屋 / From the globe to Dajia's century-old shophouses</span></div>
+  <nav id="views" aria-label="縮放 Zoom">
+    <button data-z="0">地球<small>Globe</small></button>
+    <button data-z="1">亞洲<small>Asia</small></button>
+    <button data-z="2">台灣<small>Taiwan</small></button>
+    <button data-z="3" class="on">街屋<small>Street</small></button>
+  </nav>
+  <nav id="langs" aria-label="語言 Language">
+    <button data-l="both" class="on">中英<small>Both</small></button>
+    <button data-l="zh">中文<small>ZH</small></button>
+    <button data-l="en">EN<small>English</small></button>
+  </nav>
+</header>
+<aside id="panel">
+  <div id="phead"></div>
+  <div id="tabs"><button data-t="photo" class="on">照片 Photo</button><button data-t="intro">簡介 About</button><button data-t="all">20 張 All</button></div>
+  <div id="body"></div>
+</aside>
+<div id="lb" hidden><button id="lbclose">關閉 Close ✕</button><img id="lbimg" alt=""></div>
+<div id="draft">版型骨架・樣本 1/20　Layout skeleton · sample 1 of 20</div>
+<script src="main.js?v=0.1"></script>
+</body>
+</html>

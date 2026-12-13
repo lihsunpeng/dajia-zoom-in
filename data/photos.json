@@ -1,0 +1,90 @@
+{
+ "title": {
+  "zh": "大甲拾光",
+  "en": "Dajia Heritage Zoom-In"
+ },
+ "place": {
+  "zh": "台中大甲",
+  "en": "Dajia, Taichung"
+ },
+ "intro": {
+  "h": {
+   "zh": "關於這個網頁",
+   "en": "About this page"
+  },
+  "items": [
+   {
+    "zh": "大甲順天路與文武路一帶，保留不少日治時期以來的辰野式與巴洛克風格街屋；本頁從地球一路放大，逐棟看立面。",
+    "en": "Along Shuntian Road (順天路) and Wenwu Road (文武路) in Dajia, many Tatsuno-style (辰野式) and Baroque-style shophouses still stand. This page zooms in from the globe to read their façades one by one."
+   },
+   {
+    "zh": "網路輿論中「黑道家族把持」的說法時有所聞；這屬於網路輿論中的說法，本頁不作事實判斷。",
+    "en": "Claims that local politics is “controlled by organized-crime families” are heard from time to time in online discourse. This is only what is said in online discourse; this page makes no claim of fact."
+   },
+   {
+    "zh": "白沙屯媽祖進香的轎子被暱稱為「粉紅超跑」，常被拿來與大甲鎮瀾宮的媽祖遶境相比。",
+    "en": "The Baishatun Mazu pilgrimage palanquin is nicknamed the “Pink Supercar” (粉紅超跑), and is often compared with the Dajia Jenn Lann Temple (鎮瀾宮) procession."
+   }
+  ],
+  "note": {
+   "zh": "<span class='tbd'>【待確認】立勛原文：我手上沒有他當時的英文原句，英文暫由助理依其三點重寫；請他提供原文後，英文改回原句。</span>",
+   "en": "<span class='tbd'>[TBC] The owner's original English wording was not available to me; the English above is a provisional rewrite of his three points and will be replaced by his own text.</span>"
+  }
+ },
+ "restNote": {
+  "zh": "樣本只做第 1 張；其餘 19 張待立勛確認版型後補齊（含他的自拍，會保留）。",
+  "en": "Only sample #1 is built. The other 19 photos (including the owner's selfie, which will be kept) follow once the layout is approved."
+ },
+ "photos": [
+  {
+   "no": 1,
+   "img": "assets/dajia-14-b2d6051b.jpg",
+   "title": {
+    "zh": "黃褐面磚與捲草浮雕的老街屋",
+    "en": "A Shophouse with Brown Tiles and Scrollwork"
+   },
+   "chips": [
+    {
+     "zh": "巴洛克裝飾",
+     "en": "Baroque ornament"
+    },
+    {
+     "zh": "面磚立面",
+     "en": "Tiled façade"
+    },
+    {
+     "zh": "上老下新",
+     "en": "Old above, new below"
+    }
+   ],
+   "style": {
+    "h": {
+     "zh": "風格",
+     "en": "Style"
+    },
+    "zh": "立面裝飾帶有巴洛克色彩：女兒牆中央是圓形徽飾與左右展開的捲草渦形浮雕，上方還有一條菱形格紋帶。是否屬於辰野式<span class='tbd'>【待確認】</span>。",
+    "en": "The façade carries Baroque-flavoured ornament: a round emblem at the centre of the parapet flanked by spreading scroll reliefs, with a diamond-lattice band above. Whether it counts as Tatsuno style (辰野式) is <span class='tbd'>[TBC]</span>."
+   },
+   "feat": {
+    "h": {
+     "zh": "特色",
+     "en": "Features"
+    },
+    "zh": "二樓以黃褐色面磚貼面，三扇直欄窗並排，下方是雕飾欄杆的陽台；一樓被現代手機通訊行招牌遮住，是大甲街屋「上老下新」的典型樣貌。",
+    "en": "The upper floor is clad in yellow-brown tiles with three tall windows in a row above a decorated balustrade balcony. The ground floor is hidden behind a modern phone-shop sign — the typical “old above, new below” look of Dajia shophouses."
+   },
+   "era": {
+    "h": {
+     "zh": "年代",
+     "en": "Era"
+    },
+    "zh": "年代、建築師、確切所在路段（順天路或文武路）照片看不出來：<span class='tbd'>【待確認】</span>。",
+    "en": "The date, architect and exact street (Shuntian or Wenwu Road) cannot be read from the photo: <span class='tbd'>[TBC]</span>."
+   },
+   "note": {
+    "zh": "說明依照片可見細節撰寫；未能從畫面判斷的部分不臆測。",
+    "en": "The text is based only on what is visible in the photo; nothing beyond it is assumed."
+   }
+  }
+ ]
+}

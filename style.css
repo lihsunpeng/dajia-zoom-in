@@ -58,3 +58,4 @@ body[data-lang=en] [lang=zh]{display:none}
 #hero{position:absolute;left:calc((100vw - 394px)/2);top:calc(50% + 62px);transform:translate(-50%,-50%);max-width:calc(100vw - 460px);max-height:calc(100vh - 250px);border:6px solid #fff;border-radius:22px;box-shadow:0 8px 0 var(--p2),0 14px 40px #0006;opacity:0;transition:opacity 1.2s;z-index:1}
 body.z3 #hero{opacity:1}
 @media (max-width:760px){#hero{left:50%;top:26%;max-width:90vw;max-height:40vh}}
+body.init *{transition:none!important}

@@ -52,6 +52,10 @@
     {
      "zh": "上老下新",
      "en": "Old above, new below"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -59,8 +63,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "立面裝飾帶有巴洛克色彩：女兒牆中央是圓形徽飾與左右展開的捲草渦形浮雕，上方有一條菱形格紋帶。推測屬於辰野式與仿巴洛克混合的風格特色。",
-    "en": "The façade carries Baroque-flavoured ornament: a round emblem at the centre of the parapet flanked by spreading scroll reliefs, with a diamond-lattice band above. Presumed to reflect Tatsuno-style and Baroque Revival characteristics."
+    "zh": "立面裝飾帶有巴洛克色彩：女兒牆中央是圓形徽飾與左右展開的捲草渦形浮雕，上方有一條菱形格紋帶。推測屬於日治時期帶辰野式與仿巴洛克裝飾的立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋仿巴洛克與辰野式的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "The façade carries Baroque-flavoured ornament: a round emblem at the centre of the parapet flanked by spreading scroll reliefs, with a diamond-lattice band above. Presumed to reflect a Japanese-era hybrid combining a façade decorated with Tatsuno-style and Baroque Revival ornament with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western Baroque Revival and Tatsuno-style façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -103,6 +107,10 @@
     {
      "zh": "浮雕女兒牆",
      "en": "Relief parapet"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -110,8 +118,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "兩棟相連的二層街屋，女兒牆有連續的幾何與花草浮雕帶，推測屬於仿巴洛克與在地折衷混合的風格特色。",
-    "en": "Two adjoining two-storey shophouses whose parapets carry continuous bands of geometric and floral relief. Presumed to blend Baroque Revival with local eclectic characteristics."
+    "zh": "兩棟相連的二層街屋，女兒牆有連續的幾何與花草浮雕帶。推測屬於日治時期帶仿巴洛克浮雕裝飾的立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋仿巴洛克的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "Two adjoining two-storey shophouses whose parapets carry continuous bands of geometric and floral relief. Presumed to reflect a Japanese-era hybrid combining a façade decorated with Baroque Revival relief ornament with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western Baroque Revival façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -154,6 +162,10 @@
     {
      "zh": "鐵捲門",
      "en": "Roller shutter"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -161,8 +173,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "二樓陽台的欄杆由一排圓形與橢圓孔洞組成，下方有橢圓框飾板，立面呈灰褐色水泥質感，推測屬於簡化的仿巴洛克風格特色。",
-    "en": "The balcony balustrade is a row of round and oval openings, with an oval-framed panel beneath and a weathered grey-brown cement finish. Presumed to show simplified Baroque Revival characteristics."
+    "zh": "二樓陽台的欄杆由一排圓形與橢圓孔洞組成，下方有橢圓框飾板，立面呈灰褐色水泥質感。推測屬於日治時期簡化的仿巴洛克式立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是簡化的西洋仿巴洛克立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "The balcony balustrade is a row of round and oval openings, with an oval-framed panel beneath and a weathered grey-brown cement finish. Presumed to reflect a Japanese-era hybrid combining a simplified Baroque Revival façade with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins simplified Western Baroque Revival façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -205,6 +217,10 @@
     {
      "zh": "菱形飾",
      "en": "Diamond motif"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -212,8 +228,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "立面以橫帶分層，二樓三扇窗配鐵欄，頂部是欄杆式女兒牆，入口橫匾兩側有菱形飾，推測屬於簡化的近代街屋風格特色。",
-    "en": "The façade is layered in horizontal bands, with three barred windows, a balustrade-style parapet and diamond motifs flanking the entrance lintel. Presumed to reflect a simplified modern shophouse style."
+    "zh": "立面以橫帶分層，二樓三扇窗配鐵欄，頂部是欄杆式女兒牆，入口橫匾兩側有菱形飾。推測屬於日治時期橫帶分層的簡化近代洋風立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是簡化的西洋近代立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "The façade is layered in horizontal bands, with three barred windows, a balustrade-style parapet and diamond motifs flanking the entrance lintel. Presumed to reflect a Japanese-era hybrid combining a simplified modern Western-style façade layered in horizontal bands with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins simplified modern Western façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -256,6 +272,10 @@
     {
      "zh": "騎樓",
      "en": "Arcade"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -263,8 +283,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "二樓上方有捲草浮雕的山牆，中間是帶格柵的大窗，下方有長方形框飾，推測屬於仿巴洛克的風格特色。",
-    "en": "A pediment with scroll relief crowns the upper floor, above a large grilled window and a rectangular framed panel. Presumed to reflect Baroque Revival characteristics."
+    "zh": "二樓上方有捲草浮雕的山牆，中間是帶格柵的大窗，下方有長方形框飾。推測屬於日治時期帶仿巴洛克雕飾山牆的立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋仿巴洛克的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "A pediment with scroll relief crowns the upper floor, above a large grilled window and a rectangular framed panel. Presumed to reflect a Japanese-era hybrid combining a façade crowned by a carved Baroque Revival pediment with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western Baroque Revival façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -307,6 +327,10 @@
     {
      "zh": "斑駁立面",
      "en": "Weathered wall"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -314,8 +338,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "灰褐立面上有石欄杆陽台，二樓是紅褐窗框與中央門窗，樸素而斑駁，推測屬於日治時期街屋的風格特色。",
-    "en": "A stone balustrade balcony stands on a weathered grey-brown façade; the upper floor has red-brown window frames and a central door-window. Presumed to reflect Japanese-era shophouse characteristics."
+    "zh": "灰褐立面上有石欄杆陽台，二樓是紅褐窗框與中央門窗，樸素而斑駁。推測屬於樸素的日治時期街屋立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋式與日治時期的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "A stone balustrade balcony stands on a weathered grey-brown façade; the upper floor has red-brown window frames and a central door-window. Presumed to reflect a Japanese-era hybrid combining a plain Japanese-era shophouse façade with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western and Japanese-era façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -358,6 +382,10 @@
     {
      "zh": "壁柱分隔",
      "en": "Pilaster divider"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -365,8 +393,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "長形二層立面，女兒牆是連續的幾何回紋帶，中央壁柱把立面分成兩半，五扇窗帶鐵窗花，推測屬於洗石子立面的日治至戰後初期風格特色。",
-    "en": "A long two-storey façade with a continuous geometric fret parapet, a central pilaster dividing it in two, and five windows with ornamental grilles. Presumed to show washed-terrazzo characteristics of the colonial to early postwar period."
+    "zh": "長形二層立面，女兒牆是連續的幾何回紋帶，中央壁柱把立面分成兩半，五扇窗帶鐵窗花。推測屬於日治時期帶幾何紋飾的洗石子立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋古典與幾何化的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "A long two-storey façade with a continuous geometric fret parapet, a central pilaster dividing it in two, and five windows with ornamental grilles. Presumed to reflect a Japanese-era hybrid combining a washed-terrazzo façade decorated with geometric ornament with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western classical and geometrised façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {
@@ -409,6 +437,10 @@
     {
      "zh": "再利用",
      "en": "Adaptive reuse"
+    },
+    {
+     "zh": "和洋式",
+     "en": "Wayō hybrid"
     }
    ],
    "style": {
@@ -416,8 +448,8 @@
      "zh": "風格",
      "en": "Style"
     },
-    "zh": "左棟深褐、右棟灰綠，三層立面窗格規整，右棟頂部山牆中央有小圓鐘飾，推測屬於辰野式與仿巴洛克混合的風格特色。",
-    "en": "The left block is dark brown and the right grey-green; both have three storeys of regular windows, and the right one carries a small round clock at the pediment. Presumed to blend Tatsuno-style and Baroque Revival characteristics."
+    "zh": "左棟深褐、右棟灰綠，三層立面窗格規整，右棟頂部山牆中央有小圓鐘飾。推測屬於日治時期帶辰野式與仿巴洛克特徵的立面與台灣傳統閩南店屋格局融合的街屋，民間常泛稱「和洋式」；融合的是西洋仿巴洛克與辰野式的立面語彙，以及台灣在地亭仔腳店屋空間。",
+    "en": "The left block is dark brown and the right grey-green; both have three storeys of regular windows, and the right one carries a small round clock at the pediment. Presumed to reflect a Japanese-era hybrid combining a façade showing Tatsuno-style and Baroque Revival features with a traditional Taiwanese Minnan shophouse layout (commonly referred to informally as Wayō / Japanese-Western style in Taiwan); the fusion joins Western Baroque Revival and Tatsuno-style façade vocabulary with the local arcade (亭仔腳) shophouse space."
    },
    "feat": {
     "h": {

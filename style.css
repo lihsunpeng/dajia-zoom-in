@@ -99,3 +99,6 @@ body[data-lang=zh] #home .en{display:none}
 #fly{background:#fff;border:3px solid var(--p4);border-radius:999px;padding:5px 12px;font-weight:800;font-size:14px;box-shadow:0 3px 0 #B9823A;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;min-height:44px;color:var(--p3)}
 #fly small{font-size:10px;font-weight:600;color:#2F6F9F}
 @media (max-width:760px){#fly{min-height:36px;padding:1px 9px;font-size:13px;border-width:2px}#fly small{font-size:9px}}
+
+/* v2.1: keep globe fully unobstructed — no bottom bar; use top 街屋 Street button / 大甲 pin to reopen card */
+#dock{display:none!important}

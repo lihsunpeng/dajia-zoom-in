@@ -1,6 +1,6 @@
 (async function(){
 const $=s=>document.querySelector(s);
-const [D,M]=await Promise.all([fetch('data/photos.json?v=4').then(r=>r.json()),fetch('data/map.json?v=4').then(r=>r.json())]);
+const [D,M]=await Promise.all([fetch('data/photos.json?v=5').then(r=>r.json()),fetch('data/map.json?v=5').then(r=>r.json())]);
 const P=D.photos,N=P.length;let cur=0,tab='photo';
 const pin=$('#pin'),svg=$('#vmap');
 const PIN={lon:120.62,lat:24.35};
@@ -62,6 +62,7 @@ function flyTour(){
 document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;folded=z<5;setZ(z);});
 $('#fly').onclick=()=>flyTour();
 $('#fold').onclick=()=>{folded=true;syncCard();};
+$('#tomap').onclick=()=>{tourId++;folded=true;setZ(4);};
 $('#expand').onclick=()=>{tourId++;folded=false;if(window.__z!==5)setZ(5);else land();};
 pin.onclick=()=>{tourId++;folded=false;setZ(5);};
 document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>{document.body.dataset.lang=b.dataset.l;document.querySelectorAll('#langs button').forEach(x=>x.classList.toggle('on',x===b));});

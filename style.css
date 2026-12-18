@@ -111,3 +111,33 @@ body.nojs #panel{display:none}
 #top{z-index:30}
 #top button,#top a,#views button,#langs button{pointer-events:auto;touch-action:manipulation;position:relative;z-index:31;-webkit-tap-highlight-color:rgba(31,111,168,.25)}
 #pin{z-index:3}
+
+/* v4: vector map, six-stage zoom. Concept: one golden thread of light gathers from globe to shophouse.
+   Palette: deep sea blue / mist blue / rice paper / ink green / Taichung gold / brick orange (no pink). */
+#stage{background:linear-gradient(180deg,#8FC7E8,#CDE9F6)}
+#vmap{position:absolute;inset:0;width:100%;height:100%;transition:opacity 1s}
+#vmap .ocean{fill:#A9D6EE}
+#vmap path{vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#vmap .land{fill:#F3EAD3;stroke:#7FA8B8;stroke-width:1}
+#vmap .land.hl{fill:#2E7D6B;stroke:#175A4A;stroke-width:1.6}
+#vmap .county{fill:#EFE3C2;stroke:#8A9B6E;stroke-width:1.1;opacity:0;transition:opacity .8s}
+#vmap .county.hl{fill:#E9B44C;stroke:#9A6B14;stroke-width:1.8}
+#vmap .district{fill:#F6EBCB;fill-opacity:.55;stroke:#B09A6A;stroke-width:1.1;opacity:0;transition:opacity .8s}
+#vmap .district.hl{fill:#D97B3F;stroke:#8A3E14;stroke-width:2}
+body.z2 #vmap .county,body.z3 #vmap .county,body.z4 #vmap .county,body.z5 #vmap .county{opacity:1}
+body.z3 #vmap .district,body.z4 #vmap .district,body.z5 #vmap .district{opacity:1}
+body.z3 #vmap .land,body.z4 #vmap .land,body.z5 #vmap .land{opacity:.35}
+.maplabel{font-weight:800;fill:#123E5C;text-anchor:middle;paint-order:stroke;stroke:#FFFFFF;opacity:0;transition:opacity .8s;pointer-events:none}
+body.z2 .lb-tw,body.z3 .lb-tc,body.z4 .lb-dj{opacity:1}
+body.landed #vmap,body.landed #pin,body.landed #stagelabel{opacity:0}
+#stagelabel{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(66px + var(--sab));z-index:7;background:#123E5CE6;color:#fff;border:2px solid #E9B44C;border-radius:999px;padding:5px 18px;font-weight:800;font-size:16px;white-space:nowrap;transition:opacity .6s;pointer-events:none}
+#stagelabel .en{color:#F6D98A;font-size:13px}
+#credit{position:fixed;left:8px;bottom:calc(6px + var(--sab));z-index:7;font-size:10px;color:#2F5F7F;background:#FFFFFFB8;border-radius:8px;padding:1px 7px;max-width:70vw}
+body.landed #credit{display:none}
+#views small,#langs small,#fly small{font-size:12px}
+#title .t2{font-size:13px}
+@media (max-width:760px){
+ #views small,#langs small,#fly small{font-size:12px}
+ #views button,#langs button,#fly{min-height:44px;padding:2px 8px;font-size:13px}
+ #stagelabel{font-size:14px;bottom:calc(72px + var(--sab))}
+}

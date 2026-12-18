@@ -1,68 +1,74 @@
 (async function(){
 const $=s=>document.querySelector(s);
-const D=await fetch('data/photos.json?v=3').then(r=>r.json());
+const [D,M]=await Promise.all([fetch('data/photos.json?v=4').then(r=>r.json()),fetch('data/map.json?v=4').then(r=>r.json())]);
 const P=D.photos,N=P.length;let cur=0,tab='photo';
-const map=$('#map'),pin=$('#pin');
+const pin=$('#pin'),svg=$('#vmap');
 const PIN={lon:120.62,lat:24.35};
-const ZS=[{s:1.0},{s:3.2},{s:14}];
-function layout(){
-  map.dataset.js='1';
-  const vw=Math.max(innerWidth||0,document.documentElement.clientWidth||0),vh=Math.max(innerHeight||0,document.documentElement.clientHeight||0,(window.visualViewport&&visualViewport.height)||0);const mw=Math.max(vw,vh*2),mh=mw/2;
-  map.style.width=mw+'px';map.style.height=mh+'px';
-  const px=(PIN.lon+180)/360*mw,py=(90-PIN.lat)/180*mh;
-  const cx=vw>760&&!document.body.classList.contains('cardhide')?(vw-394)/2:vw/2,cy=vh*.48;
-  const z=window.__z===undefined?3:window.__z;const sc=z>=3?34:ZS[z].s;
-  map.style.transform='translate('+(cx-px*sc)+'px,'+(cy-py*sc)+'px) scale('+sc+')';
-  pin.style.left=cx+'px';pin.style.top=cy+'px';
+const NS='http://www.w3.org/2000/svg';
+function addPaths(gid,items,cls,hl){const g=$(gid);for(const it of items){const p=document.createElementNS(NS,'path');p.setAttribute('d',it.d);p.setAttribute('class',cls+(hl&&hl(it)?' hl':''));const t=document.createElementNS(NS,'title');t.textContent=it.n;p.appendChild(t);g.appendChild(p);}}
+addPaths('#gworld',M.world,'land',it=>it.n==='Taiwan');
+addPaths('#gcounty',M.counties,'county',it=>it.id==='66000');
+addPaths('#gdistrict',M.districts,'district',it=>it.n==='大甲區');
+const LABELS=[['台灣 Taiwan',120.95,23.7,'lb-tw'],['台中市 Taichung',120.95,24.25,'lb-tc'],['大甲區 Dajia District',120.62,24.39,'lb-dj']];
+for(const [txt,lon,lat,cls] of LABELS){const t=document.createElementNS(NS,'text');t.textContent=txt;t.setAttribute('x',lon);t.setAttribute('y',-lat);t.setAttribute('class','maplabel '+cls);$('#glabels').appendChild(t);}
+// six stages: viewBox [x,y,w,h] in lon/-lat space
+const VB=[[-180,-90,360,180],[62,-56,96,72],[118.6,-25.9,4.6,5.2],[120.32,-24.60,1.15,0.86],[120.47,-24.47,0.34,0.26],[120.54,-24.415,0.17,0.13]];
+const LV=[['地球','Globe'],['亞洲','Asia'],['台灣島輪廓','Taiwan Outline'],['台中市','Taichung City'],['大甲區','Dajia District'],['街屋','Street']];
+let vb=VB[5].slice(),anim=null;
+function applyVB(){
+  svg.setAttribute('viewBox',vb.join(' '));
+  const w=innerWidth,h=innerHeight,sc=Math.min(w/vb[2],h/vb[3]);
+  const ox=(w-vb[2]*sc)/2,oy=(h-vb[3]*sc)/2;
+  pin.style.left=(ox+(PIN.lon-vb[0])*sc)+'px';
+  pin.style.top=(oy+(-PIN.lat-vb[1])*sc)+'px';
+  document.querySelectorAll('.maplabel').forEach(t=>{t.style.fontSize=(15/sc)+'px';t.style.strokeWidth=(3.5/sc)+'px';});
 }
-let folded=false;const LV=[['地球','Globe'],['亞洲','Asia'],['台灣','Taiwan'],['街屋','Street']];
-function syncCard(){const z=window.__z===undefined?3:window.__z;const hide=folded||z<3;document.body.classList.toggle('cardhide',hide);$('#dock').hidden=!hide;$('#docklvl').innerHTML='<span lang="zh">'+LV[z][0]+'</span> <span class="en" lang="en">'+LV[z][1]+'</span>';}
-let tourId=0,landT=null,cur3=false;
-function setZ(z,keepTour){
+function animateVB(to,dur,done){
+  cancelAnimationFrame(anim);const from=vb.slice(),t0=performance.now();
+  const step=t=>{let k=Math.min(1,(t-t0)/dur);k=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+    // interpolate in log-width space for even zoom feel
+    const lw=Math.exp(Math.log(from[2])+(Math.log(to[2])-Math.log(from[2]))*k);
+    const lh=lw*to[3]/to[2];
+    const cx=(from[0]+from[2]/2)+((to[0]+to[2]/2)-(from[0]+from[2]/2))*k;
+    const cy=(from[1]+from[3]/2)+((to[1]+to[3]/2)-(from[1]+from[3]/2))*k;
+    vb=[cx-lw/2,cy-lh/2,lw,lh];applyVB();
+    if(k<1)anim=requestAnimationFrame(step);else{vb=to.slice();applyVB();if(done)done();}};
+  anim=requestAnimationFrame(step);
+}
+let folded=false;
+function syncCard(){const z=window.__z===undefined?5:window.__z;const hide=folded||z<5;document.body.classList.toggle('cardhide',hide);$('#dock').hidden=!hide;$('#docklvl').innerHTML='<span lang="zh">'+LV[z][0]+'</span> <span class="en" lang="en">'+LV[z][1]+'</span>';
+  $('#stagelabel').innerHTML='<span lang="zh">'+LV[z][0]+'</span> <span class="en" lang="en">'+LV[z][1]+'</span>';}
+let tourId=0,landT=null;
+function setZ(z,keepTour,dur){
   if(!keepTour)tourId++;
-  if(z===3&&window.__z===3&&document.body.classList.contains('landed')){folded=false;syncCard();layout();return;}
   clearTimeout(landT);landT=null;
-  window.__z=z;
   const fromStreet=document.body.classList.contains('landed');
-  if(z===3)folded=false;
-  const apply=()=>{
-    // during zoom keep the map visible; street photo lands after the zoom finishes
-    document.body.className='z'+z+(z===3?' flying':'')+(window.__init?'':' init');
-    syncCard();
-    if(z===3&&!document.body.classList.contains('cardhide')){document.body.classList.add('cardhide');$('#dock').hidden=false;}
-    document.querySelectorAll('#views button').forEach(b=>b.classList.toggle('on',+b.dataset.z===z));
-    layout();
-    if(z===3){landT=setTimeout(land,window.__init?1900:0);}
-  };
-  if(fromStreet&&z<3){
-    // reveal map at the close street scale first, then zoom out
-    document.body.classList.remove('landed');document.body.classList.add('flying');
-    const keep=window.__z;window.__z=3;layout();window.__z=keep;
-    void map.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(apply));
-  }else apply();
+  window.__z=z;if(z===5)folded=false;
+  document.body.className='z'+z+(z===5?' flying':'')+(window.__init?'':' init');
+  document.body.dataset.lang=document.body.dataset.lang||'both';
+  syncCard();
+  document.querySelectorAll('#views button').forEach(b=>b.classList.toggle('on',+b.dataset.z===z));
+  animateVB(VB[z],dur||2400,()=>{if(z===5)land();});
 }
-function land(){
-  landT=null;if(window.__z!==3)return;
-  document.body.classList.remove('flying');document.body.classList.add('landed');
-  syncCard();layout();
-}
+function land(){landT=null;if(window.__z!==5)return;document.body.classList.remove('flying');document.body.classList.add('landed');syncCard();applyVB();}
 function flyTour(){
   const id=++tourId;folded=true;
-  const steps=[[0,0],[1,1500],[2,3300],[3,5100]];
-  if(window.__z===0&&!document.body.classList.contains('landed')){steps.shift();steps.forEach(s=>s[1]-=300);}
-  else setZ(0,true);
-  steps.forEach(([z,t])=>{if(t===0&&z===0)return;setTimeout(()=>{if(id!==tourId)return;if(z===3)folded=false;setZ(z,true);},t);});
+  const seq=[0,1,2,3,4,5];let i=0;
+  const next=()=>{if(id!==tourId)return;const z=seq[i];if(z===5)folded=false;
+    setZ(z,true,i===0?900:3000);
+    i++;if(i<seq.length)setTimeout(next,i===1?1600:4400);};
+  next();
 }
-document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;if(z===0){flyTour();return;}folded=z<3;setZ(z);});
+document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;folded=z<5;setZ(z);});
 $('#fly').onclick=()=>flyTour();
-$('#fold').onclick=()=>{folded=true;syncCard();layout();};
-$('#expand').onclick=()=>{tourId++;folded=false;if(window.__z!==3)setZ(3);else{clearTimeout(landT);land();}};
-pin.onclick=()=>{tourId++;folded=false;setZ(3);};
+$('#fold').onclick=()=>{folded=true;syncCard();};
+$('#expand').onclick=()=>{tourId++;folded=false;if(window.__z!==5)setZ(5);else land();};
+pin.onclick=()=>{tourId++;folded=false;setZ(5);};
 document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>{document.body.dataset.lang=b.dataset.l;document.querySelectorAll('#langs button').forEach(x=>x.classList.toggle('on',x===b));});
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
 function setTab(t){tab=t;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===t));render();}
-addEventListener('resize',layout);addEventListener('orientationchange',()=>setTimeout(layout,250));if(window.visualViewport)visualViewport.addEventListener('resize',layout);addEventListener('load',layout);addEventListener('pageshow',layout);
-function go(i){cur=(i+N)%N;tourId++;folded=false;if(window.__z!==3)setZ(3);else{if(!landT)land();}setTab('photo');}
+addEventListener('resize',applyVB);addEventListener('orientationchange',()=>setTimeout(applyVB,250));
+function go(i){cur=(i+N)%N;tourId++;folded=false;if(window.__z!==5)setZ(5);else land();setTab('photo');}
 $('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
 addEventListener('keydown',e=>{if(!$('#lb').hidden){if(e.key==='Escape')$('#lb').hidden=true;return;}if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1);});
 const block=o=>'<div lang="zh">'+o.zh+'</div><div class="en" lang="en">'+o.en+'</div>';
@@ -92,9 +98,9 @@ $('#lbclose').onclick=()=>$('#lb').hidden=true;$('#lb').onclick=e=>{if(e.target.
 const ex=new URLSearchParams(location.search);
 if(ex.has('p'))cur=Math.max(0,Math.min(N-1,+ex.get('p')-1));
 window.__init=false;const zq=ex.has('z')?+ex.get('z'):null;
-if(zq===null&&!ex.has('p')&&!ex.has('t')){folded=true;setZ(0,true);}else setZ(zq===null?3:zq,true);if(ex.has('t'))tab=ex.get('t');setTab(tab);
+if(zq===null&&!ex.has('p')&&!ex.has('t')){folded=true;setZ(0,true);}else setZ(zq===null?5:zq,true,10);if(ex.has('t'))tab=ex.get('t');setTab(tab);
 setTimeout(()=>{window.__init=true;document.body.classList.remove('init');if(zq===null&&!ex.has('p')&&!ex.has('t'))flyTour();},350);
 window.__app=true;
-if(window.__zq&&window.__zq.length){const z=window.__zq[window.__zq.length-1];window.__zq.length=0;if(z===0)flyTour();else{tourId++;folded=z<3;setZ(z);}}
+if(window.__zq&&window.__zq.length){const z=window.__zq[window.__zq.length-1];window.__zq.length=0;tourId++;folded=z<5;setZ(z);}
 else if(window.__flyq){window.__flyq=false;flyTour();}
 })();

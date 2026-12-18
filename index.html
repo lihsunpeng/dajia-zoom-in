@@ -5,18 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>大甲拾光｜Dajia Heritage Zoom-In</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237DB8E8'/%3E%3Cpath d='M32 14c-8 0-13 6-13 13 0 9 13 23 13 23s13-14 13-23c0-7-5-13-13-13z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body data-lang="both" class="init nojs">
-<div id="stage"><div id="map"><img id="earth" src="assets/earth.jpg" alt=""></div><div id="pin"><i></i><b>大甲 Dajia</b></div><div id="street"></div><img id="hero" alt=""></div>
+<div id="stage"><svg id="vmap" viewBox="-180 -90 360 180" preserveAspectRatio="xMidYMid meet" aria-label="向量地圖 Vector map"><rect x="-180" y="-90" width="360" height="180" class="ocean"/><g id="gworld"></g><g id="gcounty"></g><g id="gdistrict"></g><g id="glabels"></g></svg><div id="stagelabel"></div><div id="credit">地圖資料 Map data: Natural Earth（public domain）· 台灣行政界 Taiwan boundaries: waiting7777/taiwan-vue-components（MIT）</div><div id="pin"><i></i><b>大甲 Dajia</b></div><div id="street"></div><img id="hero" alt=""></div>
 <header id="top">
-  <a id="home" href="https://lihsunpeng.github.io/lihsun-studio/" aria-label="回首頁 Back to Home"><span lang="zh">🏠 首頁</span><span class="en" lang="en">Home</span></a>
+  <a id="home" href="https://lihsunpeng.github.io/lihsun-studio/?v=49" aria-label="回首頁 Back to Home"><span lang="zh">🏠 首頁</span><span class="en" lang="en">Home</span></a>
   <div id="title"><span class="t1">大甲拾光</span><span class="t2">Dajia Heritage Zoom-In · 從地球飛進順天路・文武路的百年街屋 / From the globe to Dajia's century-old shophouses</span></div>
   <nav id="views" aria-label="縮放 Zoom">
     <button data-z="0">地球<small>Globe</small></button>
     <button data-z="1">亞洲<small>Asia</small></button>
     <button data-z="2">台灣<small>Taiwan</small></button>
-    <button data-z="3" class="on">街屋<small>Street</small></button>
+    <button data-z="3">台中市<small>Taichung</small></button>
+    <button data-z="4">大甲區<small>Dajia</small></button>
+    <button data-z="5" class="on">街屋<small>Street</small></button>
     <button id="fly" type="button" aria-label="從地球拉近 Zoom-In from Globe">▶ 從地球拉近<small>Zoom-In</small></button>
   </nav>
   <nav id="langs" aria-label="語言 Language">
@@ -43,7 +45,7 @@
   var q=[];window.__zq=q;window.__flyq=false;
   function vh(){return Math.max(window.innerHeight||0,document.documentElement.clientHeight||0,(window.visualViewport&&visualViewport.height)||0);}
   function vw(){return Math.max(window.innerWidth||0,document.documentElement.clientWidth||0);}
-  window.__fill=function(){var m=document.getElementById('map');if(!m||m.dataset.js)return;var W=vw(),H=vh();var mw=Math.max(W,H*2);m.style.width=mw+'px';m.style.height=(mw/2)+'px';m.style.transform='translate(0,'+((H-mw/2)/2)+'px)';};
+  window.__fill=function(){};
   function bind(){document.body.classList.remove('nojs');window.__fill();
     document.querySelectorAll('#views button').forEach(function(b){b.addEventListener('click',function(){if(!window.__app)q.push(+b.dataset.z);});});
     var f=document.getElementById('fly');if(f)f.addEventListener('click',function(){if(!window.__app)window.__flyq=true;});
@@ -53,6 +55,6 @@
   if(window.visualViewport)visualViewport.addEventListener('resize',function(){window.__fill();});
 })();
 </script>
-<script src="main.js?v=3"></script>
+<script src="main.js?v=4"></script>
 </body>
 </html>

@@ -1,12 +1,13 @@
 (async function(){
 const $=s=>document.querySelector(s);
-const D=await fetch('data/photos.json?v=2').then(r=>r.json());
+const D=await fetch('data/photos.json?v=3').then(r=>r.json());
 const P=D.photos,N=P.length;let cur=0,tab='photo';
 const map=$('#map'),pin=$('#pin');
 const PIN={lon:120.62,lat:24.35};
 const ZS=[{s:1.0},{s:3.2},{s:14}];
 function layout(){
-  const vw=innerWidth,vh=innerHeight;const mw=Math.max(vw,vh*2),mh=mw/2;
+  map.dataset.js='1';
+  const vw=Math.max(innerWidth||0,document.documentElement.clientWidth||0),vh=Math.max(innerHeight||0,document.documentElement.clientHeight||0,(window.visualViewport&&visualViewport.height)||0);const mw=Math.max(vw,vh*2),mh=mw/2;
   map.style.width=mw+'px';map.style.height=mh+'px';
   const px=(PIN.lon+180)/360*mw,py=(90-PIN.lat)/180*mh;
   const cx=vw>760&&!document.body.classList.contains('cardhide')?(vw-394)/2:vw/2,cy=vh*.48;
@@ -52,7 +53,7 @@ function flyTour(){
   else setZ(0,true);
   steps.forEach(([z,t])=>{if(t===0&&z===0)return;setTimeout(()=>{if(id!==tourId)return;if(z===3)folded=false;setZ(z,true);},t);});
 }
-document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;folded=z<3;setZ(z);});
+document.querySelectorAll('#views button').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;if(z===0){flyTour();return;}folded=z<3;setZ(z);});
 $('#fly').onclick=()=>flyTour();
 $('#fold').onclick=()=>{folded=true;syncCard();layout();};
 $('#expand').onclick=()=>{tourId++;folded=false;if(window.__z!==3)setZ(3);else{clearTimeout(landT);land();}};
@@ -60,7 +61,7 @@ pin.onclick=()=>{tourId++;folded=false;setZ(3);};
 document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>{document.body.dataset.lang=b.dataset.l;document.querySelectorAll('#langs button').forEach(x=>x.classList.toggle('on',x===b));});
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.t));
 function setTab(t){tab=t;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===t));render();}
-addEventListener('resize',layout);
+addEventListener('resize',layout);addEventListener('orientationchange',()=>setTimeout(layout,250));if(window.visualViewport)visualViewport.addEventListener('resize',layout);addEventListener('load',layout);addEventListener('pageshow',layout);
 function go(i){cur=(i+N)%N;tourId++;folded=false;if(window.__z!==3)setZ(3);else{if(!landT)land();}setTab('photo');}
 $('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
 addEventListener('keydown',e=>{if(!$('#lb').hidden){if(e.key==='Escape')$('#lb').hidden=true;return;}if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1);});
@@ -93,4 +94,7 @@ if(ex.has('p'))cur=Math.max(0,Math.min(N-1,+ex.get('p')-1));
 window.__init=false;const zq=ex.has('z')?+ex.get('z'):null;
 if(zq===null&&!ex.has('p')&&!ex.has('t')){folded=true;setZ(0,true);}else setZ(zq===null?3:zq,true);if(ex.has('t'))tab=ex.get('t');setTab(tab);
 setTimeout(()=>{window.__init=true;document.body.classList.remove('init');if(zq===null&&!ex.has('p')&&!ex.has('t'))flyTour();},350);
+window.__app=true;
+if(window.__zq&&window.__zq.length){const z=window.__zq[window.__zq.length-1];window.__zq.length=0;if(z===0)flyTour();else{tourId++;folded=z<3;setZ(z);}}
+else if(window.__flyq){window.__flyq=false;flyTour();}
 })();

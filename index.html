@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>大甲拾光｜Dajia Heritage Zoom-In</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237DB8E8'/%3E%3Cpath d='M32 14c-8 0-13 6-13 13 0 9 13 23 13 23s13-14 13-23c0-7-5-13-13-13z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=2.1">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-<body data-lang="both" class="init">
+<body data-lang="both" class="init nojs">
 <div id="stage"><div id="map"><img id="earth" src="assets/earth.jpg" alt=""></div><div id="pin"><i></i><b>大甲 Dajia</b></div><div id="street"></div><img id="hero" alt=""></div>
 <header id="top">
   <a id="home" href="https://lihsunpeng.github.io/lihsun-studio/" aria-label="回首頁 Back to Home"><span lang="zh">🏠 首頁</span><span class="en" lang="en">Home</span></a>
@@ -37,6 +37,22 @@
 </div>
 <div id="lb" hidden><button id="lbclose">關閉 Close ✕</button><img id="lbimg" alt=""></div>
 
-<script src="main.js?v=2"></script>
+<script>
+/* v3 bootstrap: size the map to the full viewport immediately and queue zoom-button taps until main.js is ready. */
+(function(){
+  var q=[];window.__zq=q;window.__flyq=false;
+  function vh(){return Math.max(window.innerHeight||0,document.documentElement.clientHeight||0,(window.visualViewport&&visualViewport.height)||0);}
+  function vw(){return Math.max(window.innerWidth||0,document.documentElement.clientWidth||0);}
+  window.__fill=function(){var m=document.getElementById('map');if(!m||m.dataset.js)return;var W=vw(),H=vh();var mw=Math.max(W,H*2);m.style.width=mw+'px';m.style.height=(mw/2)+'px';m.style.transform='translate(0,'+((H-mw/2)/2)+'px)';};
+  function bind(){document.body.classList.remove('nojs');window.__fill();
+    document.querySelectorAll('#views button').forEach(function(b){b.addEventListener('click',function(){if(!window.__app)q.push(+b.dataset.z);});});
+    var f=document.getElementById('fly');if(f)f.addEventListener('click',function(){if(!window.__app)window.__flyq=true;});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind);else bind();
+  addEventListener('resize',function(){window.__fill();});
+  if(window.visualViewport)visualViewport.addEventListener('resize',function(){window.__fill();});
+})();
+</script>
+<script src="main.js?v=3"></script>
 </body>
 </html>

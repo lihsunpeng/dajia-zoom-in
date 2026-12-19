@@ -168,3 +168,77 @@ body.landed #body h3{margin:8px 0 1px}
  body.landed #albumbar{padding:6px 8px 0}
  body.landed #stepper,body.landed #tabs{padding-left:8px;padding-right:8px}
 }
+
+/* ===== v8: cinematic 3D globe opening (MapLibre globe) → Asia → Taiwan outline → Taichung → Dajia → Street ===== */
+html,body{background:#06182F}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;background-color:#06182F;
+ background-image:
+  radial-gradient(1.4px 1.4px at 12% 18%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 28% 72%,#dbeafe 50%,transparent 52%),
+  radial-gradient(1.6px 1.6px at 44% 30%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 62% 84%,#fff 50%,transparent 52%),
+  radial-gradient(1.3px 1.3px at 76% 22%,#fef3c7 50%,transparent 52%),radial-gradient(1px 1px at 88% 62%,#fff 50%,transparent 52%),
+  radial-gradient(1.8px 1.8px at 8% 88%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 52% 8%,#fff 50%,transparent 52%),
+  radial-gradient(1.2px 1.2px at 36% 52%,#e0f2fe 50%,transparent 52%),radial-gradient(1px 1px at 94% 12%,#fff 50%,transparent 52%),
+  radial-gradient(ellipse at 50% 55%,#0E3A66 0%,#06182F 70%);
+ background-size:260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,260px 260px,100% 100%;
+ animation:twinkle 6s ease-in-out infinite alternate}
+@keyframes twinkle{from{filter:brightness(1)}to{filter:brightness(1.25)}}
+#stage{background:transparent;z-index:1}
+#map{position:absolute;inset:0;width:100%;height:100%;transform:none!important;transition:opacity 1.4s ease;background:transparent}
+#map .maplibregl-canvas{outline:none}
+.maplibregl-canvas-container.maplibregl-interactive{cursor:grab}
+.maplibregl-ctrl-attrib{font-size:10px;background:#ffffffcc!important;border-radius:8px 0 0 0}
+body.landed #map{opacity:0}
+body.landed #stars{opacity:0}
+#street{transition:opacity 1.6s ease}
+/* stage subtitle pill: small, translucent, under the header, never over the map centre */
+#stagelabel{position:fixed;left:50%;bottom:auto;transform:translateX(-50%);z-index:4;top:calc(var(--hdrb,150px) + 8px);height:auto;
+ display:flex;align-items:center;gap:8px;white-space:nowrap;pointer-events:none;
+ background:#0B2A4A8C;color:#fff;border:1.5px solid #FFE08A99;border-radius:999px;padding:4px 14px;backdrop-filter:blur(6px);
+ font-weight:800;font-size:14px;line-height:1.2;box-shadow:0 2px 12px #0004;transition:opacity .6s,top .3s}
+#stagelabel b{font-weight:800}
+#stagelabel .en{color:#FFE9A8;font-size:13px}
+#stagelabel small{font-weight:600;font-size:12px;color:#E6F1FB}
+#stagelabel small .en{font-size:12px;color:#E6F1FB}
+#stagelabel .steps{display:inline-flex;gap:3px;margin-left:2px}
+#stagelabel .steps i{width:6px;height:6px;border-radius:50%;background:#ffffff55;display:block}
+#stagelabel .steps i.on{background:#FFD36B}
+body[data-lang=zh] #stagelabel .en,body[data-lang=zh] #stagelabel .sep{display:none}
+body[data-lang=en] #stagelabel [lang=zh],body[data-lang=en] #stagelabel .sep{display:none}
+body.landed:not(.cardhide) #stagelabel{opacity:0}
+@media (max-width:760px){
+ #stagelabel{font-size:13px;padding:3px 11px;gap:6px;max-width:calc(100vw - 16px)}
+ #stagelabel small{font-size:11px}
+ #stagelabel small .en{font-size:11px}
+}
+/* golden beacon pin */
+.djpin{cursor:pointer;text-align:center;position:relative}
+.djpin i{display:block;width:24px;height:24px;margin:0 auto;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:radial-gradient(circle at 35% 35%,#FFE9A8,#E0A85C 60%,#B9823A);border:3px solid #fff;box-shadow:0 2px 8px #0006;position:relative;z-index:1}
+.djpin .pulse{position:absolute;left:50%;top:14px;width:26px;height:26px;margin-left:-13px;border-radius:50%;border:3px solid #FFD36B;animation:pulse 1.8s ease-out infinite;pointer-events:none}
+@keyframes pulse{0%{transform:scale(.6);opacity:.95}100%{transform:scale(2.6);opacity:0}}
+.djpin b{display:block;margin-top:6px;background:#fff;border:2px solid #E0A85C;border-radius:12px;padding:1px 8px;font-size:12px;font-weight:800;white-space:nowrap;color:#175A8A;box-shadow:0 2px 6px #0003}
+.djpin .en{font-size:12px;color:#175A8A}
+body[data-lang=zh] .djpin .en{display:none}
+body[data-lang=en] .djpin [lang=zh]{display:none}
+.maplibregl-marker{z-index:3}
+.lbl{pointer-events:none;background:#ffffffd9;border:2px solid #1F6FA8;border-radius:12px;padding:1px 10px;font-weight:800;font-size:14px;color:#175A8A;white-space:nowrap;box-shadow:0 2px 8px #0003;line-height:1.25;text-align:center;backdrop-filter:blur(3px)}
+.lbl small{display:block;font-size:11px;font-weight:600;color:#2F6F9F}
+body[data-lang=zh] .lbl small{display:none}
+.lbl.tc{border-color:#C8862F;color:#7A4A0E}
+.lbl.dj{border-color:#C8862F}
+#top{right:8px}
+@media (min-width:761px){body:not(.cardhide) #top{right:394px}}
+
+.djpin.maplibregl-marker,.lbl.maplibregl-marker{position:absolute;width:max-content}
+.djpin b{display:inline-block;white-space:nowrap}
+.djpin{display:flex;flex-direction:column;align-items:center}
+
+.djpin.far b{display:none}
+.djpin.far i{width:14px;height:14px;border-width:2px}
+.djpin.far .pulse{width:16px;height:16px;margin-left:-8px;top:8px;border-width:2px}
+/* v8: keep attribution compact at bottom-right, clear of the first-launch badge */
+.maplibregl-ctrl-bottom-right{bottom:calc(30px + env(safe-area-inset-bottom))}
+.maplibregl-ctrl-attrib.maplibregl-compact{background:#ffffffd9!important}
+
+/* v8: stage pill fits narrow phones; English subtitle/body >= 13px */
+@media (max-width:430px){#stagelabel small{display:none}}
+#phead .en{font-size:13px}

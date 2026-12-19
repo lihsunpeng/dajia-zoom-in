@@ -16,16 +16,16 @@ body.landed #street{opacity:1}body.landed #map,body.landed #pin{opacity:0}
 #top>*{pointer-events:auto}
 #title{background:#fff;border:3px solid var(--p1);border-radius:22px;padding:6px 14px;box-shadow:0 4px 0 var(--p2);display:flex;flex-direction:column;line-height:1.15;max-width:100%}
 #title .t1{font-weight:800;color:var(--p2);font-size:20px}
-#title .t2{font-size:11px;color:#2F6F9F}
+#title .t2{font-size:13px;color:#2F6F9F}
 #views,#langs{display:flex;flex-wrap:wrap;gap:6px}
 #views button,#langs button{background:#fff;border:3px solid var(--p1);border-radius:999px;padding:5px 12px;font-weight:700;font-size:14px;box-shadow:0 3px 0 var(--p2);display:flex;flex-direction:column;align-items:center;line-height:1.1;min-height:44px;justify-content:center}
-#views small,#langs small{font-size:10px;font-weight:600;color:#2F6F9F}
+#views small,#langs small{font-size:12px;font-weight:600;color:#2F6F9F}
 #views button.on,#langs button.on{background:linear-gradient(180deg,var(--p1),var(--p2));color:#fff;border-color:#fff}
 #views button.on small,#langs button.on small{color:#fff}
 #panel{position:fixed;right:12px;top:calc(12px + var(--sat));bottom:calc(12px + var(--sab));width:370px;background:#EAF4FCee;border:3px solid var(--p1);border-radius:26px;box-shadow:0 6px 0 var(--p2),0 10px 30px #7DB8E833;display:flex;flex-direction:column;z-index:6;overflow:hidden}
 #phead{padding:12px 14px 4px}
 #phead .no{display:inline-block;background:var(--p2);color:#fff;border-radius:999px;padding:0 9px;font-weight:800;font-size:13px;margin-right:6px}
-#phead .ct{font-size:12px;color:#2F6F9F;font-weight:700}
+#phead .ct{font-size:13px;color:#2F6F9F;font-weight:700}
 #phead h2{margin:4px 0 0;color:var(--p3);font-size:19px;line-height:1.3}
 #phead .en{font-size:12px;color:#27496B}
 #tabs{display:flex;gap:4px;padding:6px 10px}
@@ -37,7 +37,7 @@ body.landed #street{opacity:1}body.landed #map,body.landed #pin{opacity:0}
 #body p{margin:4px 0}
 .en{color:#27496B;font-size:13px;line-height:1.55}
 .chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}
-.chips span{background:#fff;border:2px solid var(--p1);border-radius:999px;padding:0 8px;font-size:12px;font-weight:700}
+.chips span{background:#fff;border:2px solid var(--p1);border-radius:999px;padding:0 8px;font-size:12.5px;font-weight:700}
 .note{font-size:12px;background:#fff;border-left:4px solid var(--p4);border-radius:8px;padding:4px 8px;margin:8px 0}
 body[data-lang=zh] .en,body[data-lang=zh] [lang=en]{display:none}
 body[data-lang=en] [lang=zh]{display:none}
@@ -54,16 +54,16 @@ body.landed #hero{opacity:1}
 body.init *{transition:none!important}
 #stepper{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 10px 4px}
 #stepper button{background:#fff;border:3px solid var(--p1);border-radius:999px;padding:2px 12px;font-weight:800;font-size:15px;box-shadow:0 3px 0 var(--p2);display:flex;flex-direction:column;align-items:center;line-height:1.1;min-height:44px;min-width:90px;justify-content:center;flex:0 0 auto}
-#stepper small{font-size:10px;font-weight:600;color:#2F6F9F}
+#stepper small{font-size:12px;font-weight:600;color:#2F6F9F}
 #count{background:linear-gradient(180deg,var(--p1),var(--p2));color:#fff;border:3px solid #fff;border-radius:999px;padding:6px 16px;font-weight:800;font-size:16px;min-width:76px;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .grid button.th{aspect-ratio:1;border-radius:12px;border:3px solid #fff;background-size:cover;background-position:center;position:relative;padding:0;box-shadow:0 2px 4px #1F6FA844}
 .grid button.th.cur{border-color:var(--p4)}
-.grid button.th b{position:absolute;left:3px;top:3px;background:var(--p2);color:#fff;border-radius:999px;font-size:11px;padding:0 6px}
+.grid button.th b{position:absolute;left:3px;top:3px;background:var(--p2);color:#fff;border-radius:999px;font-size:12px;padding:0 6px}
 @media (max-width:760px){
  #hero{left:50%;top:calc(118px + (50vh - 126px)/2);max-width:88vw;max-height:calc(50vh - 134px);border-width:4px;border-radius:16px}
  #views button,#langs button{min-height:36px;padding:1px 9px;font-size:13px;border-width:2px}
- #views small,#langs small{font-size:9px}
+ #views small,#langs small{font-size:12px}
  #top{gap:6px}#views,#langs{gap:4px}
  #title{padding:3px 12px;border-width:2px}#title .t1{font-size:17px}
  #panel{height:50vh}
@@ -97,8 +97,8 @@ body.cardhide.landed #hero{left:50%;max-width:88vw}
 body[data-lang=zh] #home .en{display:none}
 @media (max-width:760px){#home{min-height:36px;padding:1px 11px;font-size:14px;border-width:2px}}
 #fly{background:#fff;border:3px solid var(--p4);border-radius:999px;padding:5px 12px;font-weight:800;font-size:14px;box-shadow:0 3px 0 #B9823A;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;min-height:44px;color:var(--p3)}
-#fly small{font-size:10px;font-weight:600;color:#2F6F9F}
-@media (max-width:760px){#fly{min-height:36px;padding:1px 9px;font-size:13px;border-width:2px}#fly small{font-size:9px}}
+#fly small{font-size:12px;font-weight:600;color:#2F6F9F}
+@media (max-width:760px){#fly{min-height:36px;padding:1px 9px;font-size:13px;border-width:2px}#fly small{font-size:12px}}
 
 /* v2.1: keep globe fully unobstructed — no bottom bar; use top 街屋 Street button / 大甲 pin to reopen card */
 #dock{display:none!important}
@@ -132,7 +132,7 @@ body.z2 .lb-tw,body.z3 .lb-tc,body.z4 .lb-dj{opacity:1}
 body.landed #vmap,body.landed #pin,body.landed #stagelabel{opacity:0}
 #stagelabel{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(66px + var(--sab));z-index:7;background:#123E5CE6;color:#fff;border:2px solid #E9B44C;border-radius:999px;padding:5px 18px;font-weight:800;font-size:16px;white-space:nowrap;transition:opacity .6s;pointer-events:none}
 #stagelabel .en{color:#F6D98A;font-size:13px}
-#credit{position:fixed;left:8px;bottom:calc(6px + var(--sab));z-index:7;font-size:10px;color:#2F5F7F;background:#FFFFFFB8;border-radius:8px;padding:1px 7px;max-width:70vw}
+#credit{position:fixed;left:8px;bottom:calc(6px + var(--sab));z-index:7;font-size:12px;color:#2F5F7F;background:#FFFFFFB8;border-radius:8px;padding:1px 7px;max-width:70vw}
 body.landed #credit{display:none}
 #views small,#langs small,#fly small{font-size:12px}
 #title .t2{font-size:13px}
@@ -144,7 +144,7 @@ body.landed #credit{display:none}
 
 /* v5: album mode — top buttons hide, compact lower controls, photo + bilingual text lead (all 20 pages) */
 #albumbar{display:flex;gap:6px;align-items:center;padding:7px 10px 0}
-#albumbar button,#albumbar a{background:#fff;border:2px solid var(--p1);border-radius:999px;padding:2px 11px;font-weight:700;font-size:12.5px;min-height:30px;color:var(--p3);text-decoration:none;display:inline-flex;align-items:center;line-height:1.15;white-space:nowrap}
+#albumbar button,#albumbar a{background:#fff;border:2px solid var(--p1);border-radius:999px;padding:4px 12px;font-weight:700;font-size:13px;min-height:42px;color:var(--p3);text-decoration:none;display:inline-flex;align-items:center;line-height:1.15;white-space:nowrap}
 #tomap{background:linear-gradient(180deg,var(--p1),var(--p2))!important;color:#fff!important;border-color:#fff!important}
 #albumbar #fold{position:static;margin-left:auto}
 body.landed:not(.cardhide) #top{display:none}
@@ -152,14 +152,14 @@ body.landed #hero{top:50%;max-height:calc(100vh - 72px)}
 body.landed #phead{padding:4px 12px 0;padding-right:12px}
 body.landed #phead h2{font-size:17px;margin-top:2px}
 body.landed #stepper{gap:6px;padding:4px 10px 2px}
-body.landed #stepper button{flex-direction:row;gap:4px;min-height:32px;min-width:0;flex:1;padding:2px 8px;font-size:13px;border-width:2px;box-shadow:0 2px 0 var(--p2)}
+body.landed #stepper button{flex-direction:row;gap:4px;min-height:42px;min-width:0;flex:1;padding:2px 8px;font-size:13px;border-width:2px;box-shadow:0 2px 0 var(--p2)}
 body.landed #stepper small{font-size:12px}
 body.landed #count{padding:3px 12px;font-size:14px;min-width:64px;border-width:2px}
 body.landed #tabs{gap:4px;padding:4px 10px 2px}
-body.landed #tabs button{min-height:30px;padding:2px 4px;font-size:12.5px;border-radius:11px}
+body.landed #tabs button{min-height:42px;padding:4px 4px;font-size:13px;border-radius:11px}
 body.landed #body{padding:4px 12px 12px;line-height:1.55}
 body.landed .chips{gap:3px;margin:5px 0}
-body.landed .chips span{border-width:1.5px;padding:0 7px;font-size:11.5px;line-height:1.5}
+body.landed .chips span{border-width:1.5px;padding:1px 8px;font-size:12.5px;line-height:1.5}
 body.landed #body h3{margin:8px 0 1px}
 @media (max-width:900px){#panel{width:344px}body.landed #hero{max-width:calc(100vw - 404px)}}
 @media (max-width:760px){
@@ -186,7 +186,7 @@ html,body{background:#06182F}
 #map{position:absolute;inset:0;width:100%;height:100%;transform:none!important;transition:opacity 1.4s ease;background:transparent}
 #map .maplibregl-canvas{outline:none}
 .maplibregl-canvas-container.maplibregl-interactive{cursor:grab}
-.maplibregl-ctrl-attrib{font-size:10px;background:#ffffffcc!important;border-radius:8px 0 0 0}
+.maplibregl-ctrl-attrib{font-size:12px;background:#ffffffcc!important;border-radius:8px 0 0 0}
 body.landed #map{opacity:0}
 body.landed #stars{opacity:0}
 #street{transition:opacity 1.6s ease}
@@ -197,8 +197,8 @@ body.landed #stars{opacity:0}
  font-weight:800;font-size:14px;line-height:1.2;box-shadow:0 2px 12px #0004;transition:opacity .6s,top .3s}
 #stagelabel b{font-weight:800}
 #stagelabel .en{color:#FFE9A8;font-size:13px}
-#stagelabel small{font-weight:600;font-size:12px;color:#E6F1FB}
-#stagelabel small .en{font-size:12px;color:#E6F1FB}
+#stagelabel small{font-weight:600;font-size:12.5px;color:#E6F1FB}
+#stagelabel small .en{font-size:13px;color:#E6F1FB}
 #stagelabel .steps{display:inline-flex;gap:3px;margin-left:2px}
 #stagelabel .steps i{width:6px;height:6px;border-radius:50%;background:#ffffff55;display:block}
 #stagelabel .steps i.on{background:#FFD36B}
@@ -207,8 +207,8 @@ body[data-lang=en] #stagelabel [lang=zh],body[data-lang=en] #stagelabel .sep{dis
 body.landed:not(.cardhide) #stagelabel{opacity:0}
 @media (max-width:760px){
  #stagelabel{font-size:13px;padding:3px 11px;gap:6px;max-width:calc(100vw - 16px)}
- #stagelabel small{font-size:11px}
- #stagelabel small .en{font-size:11px}
+ #stagelabel small{font-size:12px}
+ #stagelabel small .en{font-size:13px}
 }
 /* golden beacon pin */
 .djpin{cursor:pointer;text-align:center;position:relative}
@@ -221,7 +221,7 @@ body[data-lang=zh] .djpin .en{display:none}
 body[data-lang=en] .djpin [lang=zh]{display:none}
 .maplibregl-marker{z-index:3}
 .lbl{pointer-events:none;background:#ffffffd9;border:2px solid #1F6FA8;border-radius:12px;padding:1px 10px;font-weight:800;font-size:14px;color:#175A8A;white-space:nowrap;box-shadow:0 2px 8px #0003;line-height:1.25;text-align:center;backdrop-filter:blur(3px)}
-.lbl small{display:block;font-size:11px;font-weight:600;color:#2F6F9F}
+.lbl small{display:block;font-size:12px;font-weight:600;color:#2F6F9F}
 body[data-lang=zh] .lbl small{display:none}
 .lbl.tc{border-color:#C8862F;color:#7A4A0E}
 .lbl.dj{border-color:#C8862F}
@@ -242,3 +242,15 @@ body[data-lang=zh] .lbl small{display:none}
 /* v8: stage pill fits narrow phones; English subtitle/body >= 13px */
 @media (max-width:430px){#stagelabel small{display:none}}
 #phead .en{font-size:13px}
+
+/* v9: 桌機相簿右卡拿掉與左側大圖重複的縮圖，說明區用滿（手機本來就隱藏，不動） */
+@media (min-width:761px){
+ body.landed #body .ph{display:none}
+ body.landed #body{padding-top:2px}
+ body.landed .chips{margin-top:2px}
+}
+/* v9: 手機日期徽章不壓卡片文字——卡片下緣上移，徽章落在卡片下方空帶 */
+@media (max-width:760px){
+ #panel{bottom:calc(56px + var(--sab));width:auto}
+ body.landed #panel{height:calc(60vh - 48px);height:calc(60dvh - 48px)}
+}

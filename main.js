@@ -1,6 +1,6 @@
 (async function(){
 const $=s=>document.querySelector(s);
-const V='9';
+const V='10';
 const D=await fetch('data/photos.json?v='+V).then(r=>r.json());
 const P=D.photos,N=P.length;let cur=0,tab='photo';
 const PIN=[120.6232,24.3486]; // 大甲 順天路・鎮瀾宮周邊

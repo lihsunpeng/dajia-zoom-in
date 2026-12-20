@@ -1,1088 +1,1088 @@
 {
- "title": {
-  "zh": "大甲拾光",
-  "en": "Dajia Heritage Zoom-In"
- },
- "place": {
-  "zh": "台中大甲",
-  "en": "Dajia, Taichung"
- },
- "intro": {
-  "h": {
-   "zh": "關於這個網頁",
-   "en": "About this page"
+  "title": {
+    "zh": "大甲拾光",
+    "en": "Dajia Heritage Zoom-In"
   },
-  "lead": {
-   "zh": "20 張照片依序帶你看：街屋立面（1–10）、街角與老建築（11–14）、鎮瀾宮（15–19），最後是立勛自己（20）。",
-   "en": "The 20 photos run from shophouse façades (1–10), street corners and landmarks (11–14) and Jenn Lann Temple (15–19), to the owner himself (20)."
+  "place": {
+    "zh": "台中大甲",
+    "en": "Dajia, Taichung"
   },
-  "items": [
-   {
-    "zh": "大甲順天路、文武路一帶仍保留日治時期辰野式與仿巴洛克街屋群，洗石子立面與勳章飾山牆清晰可見，現由手搖飲、藥局及農會等進駐使用。",
-    "en": "Along Shuntian and Wenwu Roads in Dajia, rows of Tatsuno-style and Baroque Revival shop-houses from the Japanese colonial era remain. Their washed-terrazzo facades and medallioned pediments are still legible, now occupied by bubble-tea shops, pharmacies and the farmers' association."
-   },
-   {
-    "zh": "除了知名的鎮瀾宮媽祖信仰，大甲長期被認為地方派系色彩濃厚，網路輿論中「黑道家族把持」的說法時有所聞，也讓部分外地遊客卻步，出現小鎮沒落的觀感。",
-    "en": "Beyond the famed Mazu faith centered at Jenn Lann Temple, Dajia has long been perceived as deeply factional. In online discourse, the phrase \"controlled by gangster families\" recurs, a perception that has deterred some outside visitors and lent the town an air of quiet decline."
-   },
-   {
-    "zh": "相較之下，近年苗栗白沙屯媽祖進香因路線彈性、被暱稱為「粉紅超跑」，其象徵正義與悲天憫人的形象，更貼近年輕世代的自主性，吸引越來越多年輕香燈腳轉往參與，形成海線兩大媽祖信仰板塊消長的對比。",
-    "en": "In contrast, the Baishatun Mazu pilgrimage in Miaoli, affectionately nicknamed the \"Pink Supercar\" for its unpredictable, free-roaming route, has come to symbolize justice and compassion. Its spontaneity resonates more with a younger generation's desire for autonomy, drawing an ever-growing number of young pilgrims and marking a shifting balance between the two great Mazu traditions of the west coast."
-   }
+  "intro": {
+    "h": {
+      "zh": "關於這個網頁",
+      "en": "About this page"
+    },
+    "lead": {
+      "zh": "20 張照片依序帶你看：街屋立面（1–10）、街角與老建築（11–14）、鎮瀾宮（15–19），最後是立勛自己（20）。",
+      "en": "The 20 photos run from shophouse façades (1–10), street corners and landmarks (11–14) and Jenn Lann Temple (15–19), to the owner himself (20)."
+    },
+    "items": [
+      {
+        "zh": "大甲順天路、文武路一帶仍保留日治時期辰野式與仿巴洛克街屋群，洗石子立面與勳章飾山牆清晰可見，現由手搖飲、藥局及農會等進駐使用。",
+        "en": "Along Shuntian and Wenwu Roads in Dajia, rows of Tatsuno-style and Baroque Revival shop-houses from the Japanese colonial era remain. Their washed-terrazzo facades and medallioned pediments are still legible, now occupied by bubble-tea shops, pharmacies and the farmers' association."
+      },
+      {
+        "zh": "除了知名的鎮瀾宮媽祖信仰，大甲長期被認為地方派系色彩濃厚，網路輿論中「黑道家族把持」的說法時有所聞，也讓部分外地遊客卻步，出現小鎮沒落的觀感。",
+        "en": "Beyond the famed Mazu faith centered at Jenn Lann Temple, Dajia has long been perceived as deeply factional. In online discourse, the phrase \"controlled by gangster families\" recurs, a perception that has deterred some outside visitors and lent the town an air of quiet decline."
+      },
+      {
+        "zh": "相較之下，近年苗栗白沙屯媽祖進香因路線彈性、被暱稱為「粉紅超跑」，其象徵正義與悲天憫人的形象，更貼近年輕世代的自主性，吸引越來越多年輕香燈腳轉往參與，形成海線兩大媽祖信仰板塊消長的對比。",
+        "en": "In contrast, the Baishatun Mazu pilgrimage in Miaoli, affectionately nicknamed the \"Pink Supercar\" for its unpredictable, free-roaming route, has come to symbolize justice and compassion. Its spontaneity resonates more with a younger generation's desire for autonomy, drawing an ever-growing number of young pilgrims and marking a shifting balance between the two great Mazu traditions of the west coast."
+      }
+    ]
+  },
+  "photos": [
+    {
+      "no": 1,
+      "src": 11,
+      "img": "assets/dajia-11-878d5be8.jpg",
+      "title": {
+        "zh": "立勛在大甲街頭自拍",
+        "en": "A Selfie on a Dajia Street"
+      },
+      "chips": [
+        {
+          "zh": "自拍",
+          "en": "Selfie"
+        },
+        {
+          "zh": "街景",
+          "en": "Street scene"
+        },
+        {
+          "zh": "藍天",
+          "en": "Blue sky"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "這是立勛的自拍照：戴眼鏡微笑，穿淺藍上衣，背後是大甲的街道、招牌與停滿的機車。",
+        "en": "The owner's selfie: smiling in glasses and a light-blue top, with a Dajia street, signs and parked scooters behind him."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "晴朗藍天下，兩側是各式招牌與樓房，右側路口有綠色斑馬線標示。",
+        "en": "Under a clear blue sky, shop signs and buildings line both sides, with a green-marked crossing on the right."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "攝於這趟大甲街屋之行。",
+        "en": "Taken on this walk through Dajia's shophouse streets."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 2,
+      "src": 15,
+      "img": "assets/dajia-15-b2d6051b.jpg",
+      "title": {
+        "zh": "黃褐面磚與捲草浮雕的老街屋",
+        "en": "A Shophouse with Brown Tiles and Scrollwork"
+      },
+      "chips": [
+        {
+          "zh": "巴洛克裝飾",
+          "en": "Baroque ornament"
+        },
+        {
+          "zh": "面磚立面",
+          "en": "Tiled façade"
+        },
+        {
+          "zh": "上老下新",
+          "en": "Old above, new below"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "立面裝飾帶有巴洛克色彩：女兒牆中央是圓形徽飾與左右展開的捲草渦形浮雕，上方有一條菱形格紋帶。推測屬於『西洋仿巴洛克／辰野式立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "The façade carries Baroque-flavoured ornament: a round emblem at the centre of the parapet flanked by spreading scroll reliefs, with a diamond-lattice band above. Presumed to pair a Western-style Baroque Revival / Tatsuno-influenced façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "二樓以黃褐色面磚貼面，三扇直欄窗並排，下方是雕飾欄杆的陽台；一樓被現代手機通訊行招牌遮住，是大甲街屋「上老下新」的典型樣貌。",
+        "en": "The upper floor is clad in yellow-brown tiles with three tall windows in a row above a decorated balustrade balcony. The ground floor is hidden behind a modern phone-shop sign — the typical “old above, new below” look of Dajia shophouses."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期，位於順天路或文武路一帶。",
+        "en": "Likely built during the Japanese colonial era, in the Shuntian / Wenwu Road area."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 3,
+      "src": 16,
+      "img": "assets/dajia-16-b8a184b9.jpg",
+      "title": {
+        "zh": "金池鐘錶行上的雙棟老街屋",
+        "en": "Twin Old Shophouses above a Watch Shop"
+      },
+      "chips": [
+        {
+          "zh": "雙棟並列",
+          "en": "Twin bays"
+        },
+        {
+          "zh": "欄杆陽台",
+          "en": "Balconies"
+        },
+        {
+          "zh": "浮雕女兒牆",
+          "en": "Relief parapet"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "兩棟相連的二層街屋，女兒牆有連續的幾何與花草浮雕帶。推測屬於『西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "Two adjoining two-storey shophouses whose parapets carry continuous bands of geometric and floral relief. Presumed to pair a Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "各棟二樓都有欄杆陽台、木窗與鐵窗，門口貼著紅色春聯；一樓招牌是「金池鐘錶行」與電信行，老立面上疊著現代招牌。",
+        "en": "Each upper floor has a balustrade balcony, timber windows and iron grilles, with red spring couplets by the doors. Ground-floor signs read “金池鐘錶行” (a watch shop) and a telecom store — modern signage laid over old façades."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 4,
+      "src": 2,
+      "img": "assets/dajia-02-2246effb.jpg",
+      "title": {
+        "zh": "圓孔欄杆陽台的老街屋",
+        "en": "A Shophouse with a Round-Hole Balustrade"
+      },
+      "chips": [
+        {
+          "zh": "圓孔欄杆",
+          "en": "Perforated balustrade"
+        },
+        {
+          "zh": "灰褐立面",
+          "en": "Weathered façade"
+        },
+        {
+          "zh": "鐵捲門",
+          "en": "Roller shutter"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "二樓陽台的欄杆由一排圓形與橢圓孔洞組成，下方有橢圓框飾板，立面呈灰褐色水泥質感。推測屬於『簡化的西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "The balcony balustrade is a row of round and oval openings, with an oval-framed panel beneath and a weathered grey-brown cement finish. Presumed to pair a simplified Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "上層有三扇窗與鐵窗，一樓鐵捲門緊閉，騎樓上方有橫向裝飾帶；外牆明顯斑駁，帶著歲月痕跡。",
+        "en": "Three windows with grilles sit above; the ground-floor shutter is down and a decorative band runs over the arcade. The weathered wall shows the marks of time."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 5,
+      "src": 1,
+      "img": "assets/dajia-01-0fe8a128.jpg",
+      "title": {
+        "zh": "「隨意館」的石材騎樓街屋",
+        "en": "Suiyi Guan: a Stone-Faced Arcade Shophouse"
+      },
+      "chips": [
+        {
+          "zh": "橫帶立面",
+          "en": "Banded façade"
+        },
+        {
+          "zh": "騎樓",
+          "en": "Arcade"
+        },
+        {
+          "zh": "菱形飾",
+          "en": "Diamond motif"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "立面以橫帶分層，二樓三扇窗配鐵欄，頂部是欄杆式女兒牆，入口橫匾兩側有菱形飾。推測屬於『簡化的近代洋風立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "The façade is layered in horizontal bands, with three barred windows, a balustrade-style parapet and diamond motifs flanking the entrance lintel. Presumed to pair a simplified modern Western-style façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "入口橫匾寫著「隨意館」，內有暖色燈光，門前停著腳踏車與機車，仍是日常使用中的店面。",
+        "en": "The lintel reads “隨意館”; warm lights glow inside and a bicycle and scooters are parked at the door — still a working shopfront."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於戰前至戰後初期，之後經過整修。",
+        "en": "Likely built between the prewar and early postwar periods, and renovated since."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 6,
+      "src": 7,
+      "img": "assets/dajia-07-5903af08.jpg",
+      "title": {
+        "zh": "「泰集百貨行」與雕飾山牆",
+        "en": "Taiji General Store and its Carved Pediment"
+      },
+      "chips": [
+        {
+          "zh": "雕飾山牆",
+          "en": "Carved pediment"
+        },
+        {
+          "zh": "雜貨店",
+          "en": "General store"
+        },
+        {
+          "zh": "騎樓",
+          "en": "Arcade"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "二樓上方有捲草浮雕的山牆，中間是帶格柵的大窗，下方有長方形框飾。推測屬於『西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "A pediment with scroll relief crowns the upper floor, above a large grilled window and a rectangular framed panel. Presumed to pair a Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "一樓是「泰集百貨行」，貨品堆到門口，紅對聯與藍色招牌讓老立面仍有生活感。",
+        "en": "The ground floor is “泰集百貨行”, a general store whose goods spill to the door; red couplets and a blue sign keep the old façade lively."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 7,
+      "src": 12,
+      "img": "assets/dajia-12-87c72a9d.jpg",
+      "title": {
+        "zh": "「仁泰堂藥房」的欄杆陽台老屋",
+        "en": "Rentaitang Pharmacy under a Balustraded Balcony"
+      },
+      "chips": [
+        {
+          "zh": "欄杆陽台",
+          "en": "Balustrade balcony"
+        },
+        {
+          "zh": "傳統藥房",
+          "en": "Traditional pharmacy"
+        },
+        {
+          "zh": "斑駁立面",
+          "en": "Weathered wall"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "灰褐立面上有石欄杆陽台，二樓是紅褐窗框與中央門窗，樸素而斑駁。推測屬於『樸素的日治時期洋風立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "A stone balustrade balcony stands on a weathered grey-brown façade; the upper floor has red-brown window frames and a central door-window. Presumed to pair a plain Japanese-era Western-style façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "一樓黑底金字的「仁泰堂藥房」匾額與門上對聯仍在，呼應藥局進駐老街屋的情況。",
+        "en": "A black board with gold characters reads “仁泰堂藥房”, with couplets on the doors — an example of pharmacies occupying the old shophouses."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 8,
+      "src": 18,
+      "img": "assets/dajia-18-cb500285.jpg",
+      "title": {
+        "zh": "幾何紋女兒牆的診所老樓",
+        "en": "A Clinic Building with a Geometric Parapet"
+      },
+      "chips": [
+        {
+          "zh": "幾何紋帶",
+          "en": "Geometric band"
+        },
+        {
+          "zh": "拱形窗",
+          "en": "Arched windows"
+        },
+        {
+          "zh": "壁柱分隔",
+          "en": "Pilaster divider"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "長形二層立面，女兒牆是連續的幾何回紋帶，中央壁柱把立面分成兩半，五扇窗帶鐵窗花。推測屬於『帶幾何紋飾的西洋式洗石子立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "A long two-storey façade with a continuous geometric fret parapet, a central pilaster dividing it in two, and five windows with ornamental grilles. Presumed to pair a Western-style washed-terrazzo façade decorated with geometric ornament with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "右側直立招牌寫著「…診所」，一樓鐵捲門下的騎樓前停了一輛白車，仍有醫療空間使用。",
+        "en": "A vertical sign on the right reads “…診所” (clinic), and a white car is parked in front of the arcade below the shutters — still in medical use."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 9,
+      "src": 6,
+      "img": "assets/dajia-06-52ab4208.jpg",
+      "title": {
+        "zh": "手搖飲與農會進駐的並列老樓",
+        "en": "Bubble-Tea Shop and Farmers' Association Side by Side"
+      },
+      "chips": [
+        {
+          "zh": "並列三層樓",
+          "en": "Adjoining 3-storey"
+        },
+        {
+          "zh": "小鐘飾",
+          "en": "Pediment clock"
+        },
+        {
+          "zh": "再利用",
+          "en": "Adaptive reuse"
+        },
+        {
+          "zh": "和洋式",
+          "en": "Wayō hybrid"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "左棟深褐、右棟灰綠，三層立面窗格規整，右棟頂部山牆中央有小圓鐘飾。推測屬於『西洋仿巴洛克／辰野式立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
+        "en": "The left block is dark brown and the right grey-green; both have three storeys of regular windows, and the right one carries a small round clock at the pediment. Presumed to pair a Western-style Baroque Revival / Tatsuno-influenced façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "左棟一樓是手搖飲店 Mr. Wish，右棟招牌寫「大甲區農會」，正是日治街屋被當代商業與農會再利用的例子。",
+        "en": "A Mr. Wish drink shop occupies the left ground floor, and a sign reads “大甲區農會” (Dajia Farmers' Association) on the right — old buildings reused by commerce and the association."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於日治時期至戰後初期。",
+        "en": "Likely built between the Japanese colonial era and the early postwar years."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 10,
+      "src": 4,
+      "img": "assets/dajia-04-32859411.jpg",
+      "title": {
+        "zh": "石材立面的裕珍馨轉角大樓",
+        "en": "The Stone-Clad Corner Building of Yuzhenxin"
+      },
+      "chips": [
+        {
+          "zh": "轉角大樓",
+          "en": "Corner block"
+        },
+        {
+          "zh": "圓弧山牆",
+          "en": "Arched pediment"
+        },
+        {
+          "zh": "石雕浮雕",
+          "en": "Stone relief"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "米色石材立面、圓弧形頂飾、窗下花草浮雕與一樓拱窗，推測屬於新古典與仿巴洛克的風格特色。",
+        "en": "Cream stone cladding, a rounded crown, floral reliefs under the windows and arched ground-floor windows. Presumed to reflect Neoclassical and Baroque Revival characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "正面中央的直式匾飾寫著「裕珍馨」，並有龍紋與圓形徽飾；柱基還有人物浮雕。",
+        "en": "A vertical panel at the centre reads “裕珍馨” with dragon motifs and a round emblem; figure reliefs sit at the pier bases."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "外觀較新，推測為戰後重建的建築。",
+        "en": "Its relatively fresh look suggests a postwar rebuilding."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 11,
+      "src": 20,
+      "img": "assets/dajia-20-e71f6f5b.jpg",
+      "title": {
+        "zh": "遮陽格柵的萬金馨大樓",
+        "en": "The Wanjinxin Building with Vertical Sun Fins"
+      },
+      "chips": [
+        {
+          "zh": "垂直格柵",
+          "en": "Vertical fins"
+        },
+        {
+          "zh": "現代主義",
+          "en": "Modernist"
+        },
+        {
+          "zh": "紅色大招牌",
+          "en": "Red banner"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "外牆是密集的垂直混凝土格柵，推測屬於戰後現代主義的風格特色。",
+        "en": "The front is a dense screen of vertical concrete fins. Presumed to reflect post-war Modernist characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "左側紅色大招牌寫著「萬金馨」，並印有「創立於1952年」等字樣；招牌上的年份是商家自述，並非建物年代。",
+        "en": "A big red banner reads “萬金馨” and states “創立於1952年” (founded 1952). That date is the shop's own claim, not the building's age."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於戰後，約 20 世紀中期以後。",
+        "en": "Likely built after the war, from the mid-20th century onward."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 12,
+      "src": 5,
+      "img": "assets/dajia-05-4133254a.jpg",
+      "title": {
+        "zh": "尖塔與哥德式尖拱窗的長形建築",
+        "en": "A Long Building with a Spire and Gothic Windows"
+      },
+      "chips": [
+        {
+          "zh": "尖塔",
+          "en": "Spire"
+        },
+        {
+          "zh": "尖拱窗",
+          "en": "Pointed arches"
+        },
+        {
+          "zh": "拱形騎樓",
+          "en": "Arched arcade"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "灰褐色立面有尖拱窗、鋸齒狀女兒牆與高聳尖塔，推測屬於哥德復興的風格特色。",
+        "en": "A grey-brown façade with pointed-arch windows, a crenellated parapet and a tall spire. Presumed to reflect Gothic Revival characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "一樓是連續拱形騎樓，前方有紅綠燈與行人；塔頂似有十字架，整體像一座教堂式建築。",
+        "en": "A continuous arched arcade runs along the ground floor beside a traffic light; a cross seems to top the spire, giving the whole a church-like presence."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於戰後，約 20 世紀中期以後。",
+        "en": "Likely built after the war, from the mid-20th century onward."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 13,
+      "src": 17,
+      "img": "assets/dajia-17-c8bdbeca.jpg",
+      "title": {
+        "zh": "「海線人文館」彩繪牆",
+        "en": "The “Coastal Line Humanities Hall” Mural"
+      },
+      "chips": [
+        {
+          "zh": "壁畫",
+          "en": "Mural"
+        },
+        {
+          "zh": "海鳥與船",
+          "en": "Birds and boat"
+        },
+        {
+          "zh": "當代街景",
+          "en": "Contemporary"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "高樓側牆的大型壁畫，以天藍底色畫出海鳥、月亮與一艘裝飾華麗的船，屬當代彩繪。",
+        "en": "A large mural on a tall building's side wall: a sky-blue ground with seabirds, a moon and an ornately decorated boat — contemporary wall painting."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "壁畫上寫著「海線人文館」，下方是便利商店與店面招牌，把文化主題帶進日常街景。",
+        "en": "The mural reads “海線人文館” (Coastal Line Humanities Hall), above ordinary shopfronts — bringing a cultural theme into the everyday streetscape."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測為近年完成的作品。",
+        "en": "Presumably a recent work."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 14,
+      "src": 8,
+      "img": "assets/dajia-08-72f57c40.jpg",
+      "title": {
+        "zh": "三個山形屋頂的站前路口",
+        "en": "A Crossing before a Three-Gabled Building"
+      },
+      "chips": [
+        {
+          "zh": "三山形屋頂",
+          "en": "Triple gables"
+        },
+        {
+          "zh": "路口",
+          "en": "Intersection"
+        },
+        {
+          "zh": "計程車",
+          "en": "Taxis"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "白色低矮建築的屋頂排成三個山形，樹木與計程車在前，風格簡潔，推測屬於戰後現代風格特色。",
+        "en": "A low white building whose roofline forms three gables, with trees and taxis in front. Presumed to reflect a simple postwar modern style."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "建築上寫著「大甲」與英文「Dajia St…」字樣，左側有紅色小屋頂的塔狀結構，推測是大甲火車站前的路口。",
+        "en": "The building reads “大甲” and “Dajia St…”, with a small red-roofed tower-like structure on the left — presumably the crossing in front of Dajia Station."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測為戰後興建或改建。",
+        "en": "Likely built or rebuilt in the postwar era."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 15,
+      "src": 3,
+      "img": "assets/dajia-03-2aa7e51d.jpg",
+      "title": {
+        "zh": "石造牌坊與木柵欄",
+        "en": "A Stone Memorial Archway behind a Timber Fence"
+      },
+      "chips": [
+        {
+          "zh": "石牌坊",
+          "en": "Stone archway"
+        },
+        {
+          "zh": "翹簷",
+          "en": "Upturned eaves"
+        },
+        {
+          "zh": "木柵欄",
+          "en": "Timber fence"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "傳統石造牌坊，屋簷兩端上翹，上方立有一塊刻字的匾額石，前方圍著木柵欄保護，推測屬於清代傳統牌坊的風格特色。",
+        "en": "A traditional stone archway with upturned eaves and an inscribed tablet on top, protected by a timber fence. Presumed to reflect Qing-dynasty memorial-arch characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "牌坊後方有紅瓦小屋頂與雜亂的現代樓房，新舊並存；推測是大甲的貞節牌坊。",
+        "en": "A small red-tiled roof and modern buildings stand behind it — old beside new. It is presumably Dajia's Chastity Archway (貞節牌坊)."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測建於清代。",
+        "en": "Likely built in the Qing dynasty."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 16,
+      "src": 10,
+      "img": "assets/dajia-10-7cc0eb81.jpg",
+      "title": {
+        "zh": "鎮瀾宮正殿外觀",
+        "en": "The Front of Jenn Lann Temple"
+      },
+      "chips": [
+        {
+          "zh": "多重屋頂",
+          "en": "Tiered roofs"
+        },
+        {
+          "zh": "剪黏裝飾",
+          "en": "Ceramic ornament"
+        },
+        {
+          "zh": "石龍柱",
+          "en": "Stone columns"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "典型台灣傳統廟宇：多重屋頂疊起，屋脊上滿是彩色人物與龍的裝飾，石柱支撐殿前，推測屬於閩南系傳統寺廟的風格特色。",
+        "en": "A classic Taiwanese temple: tiered roofs stacked high, ridges crowded with colourful figures and dragons, and stone columns holding the porch. Presumed to reflect southern Fujianese temple characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "寬角度拍攝，前方石階與廣場開闊，人們在殿前走動；屋脊的彩色裝飾推測為剪黏或交趾陶工藝。",
+        "en": "Shot wide, with open steps and forecourt where people walk. The colourful ridge decorations presumably use cut-and-paste ceramic or Koji ware."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測歷經多次重修，目前樣貌以近現代為主。",
+        "en": "Presumably rebuilt several times; its present look is largely modern."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 17,
+      "src": 9,
+      "img": "assets/dajia-09-77f677d1.jpg",
+      "title": {
+        "zh": "「護國庇民」匾額與龍柱",
+        "en": "The “Protect the Nation, Shelter the People” Plaque"
+      },
+      "chips": [
+        {
+          "zh": "金漆匾額",
+          "en": "Gilded plaque"
+        },
+        {
+          "zh": "龍柱",
+          "en": "Dragon columns"
+        },
+        {
+          "zh": "紅燈籠",
+          "en": "Red lanterns"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "殿內滿是金漆木雕與彩繪，紅色柱子貼著金字對聯，石柱雕有盤龍，推測屬於閩南系傳統廟宇的風格特色。",
+        "en": "The hall is filled with gilded carving and painting; red columns bear gold couplets and a stone column is carved with a coiling dragon. Presumed to reflect southern Fujianese temple characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "高掛的金框匾額寫著「護國庇民」，下方香案前有信眾與工作人員，兩盞紅燈籠垂在匾額旁。",
+        "en": "A gold-framed plaque reads “護國庇民”; devotees and staff stand by the incense table below, with red lanterns hanging beside it."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "匾額與木雕推測為歷代敬獻或重修之作。",
+        "en": "The plaque and carvings were presumably offered or restored over successive generations."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 18,
+      "src": 13,
+      "img": "assets/dajia-13-9371ba80.jpg",
+      "title": {
+        "zh": "金漆木雕神龕與供花",
+        "en": "A Gilded Carved Shrine with Flower Offerings"
+      },
+      "chips": [
+        {
+          "zh": "金漆木雕",
+          "en": "Gilded carving"
+        },
+        {
+          "zh": "神龕",
+          "en": "Shrine"
+        },
+        {
+          "zh": "供花",
+          "en": "Flowers"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "神龕後方滿是層層鏤刻的金漆木雕，前方有身著華麗服飾的神像與紅色蠟燭，推測屬於傳統寺廟木雕的風格特色。",
+        "en": "Layered gilded openwork carving fills the back of the shrine, with richly robed deity figures and red candles in front. Presumed to reflect traditional temple woodcarving."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "兩側鮮豔的供花把暗色木雕襯得更亮；畫面裡有一位信眾的頭頂，帶出參拜的現場感。",
+        "en": "Bright flower offerings on both sides light up the dark carving, and a worshipper's head in the foreground adds a sense of the moment."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "木雕推測為傳統工匠之作，歷經修補保存。",
+        "en": "The carving is presumably by traditional craftsmen, kept up through repairs."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 19,
+      "src": 14,
+      "img": "assets/dajia-14-a7fd39cc.jpg",
+      "title": {
+        "zh": "一排彩繪神像與紅燈籠",
+        "en": "A Row of Painted Statues and Red Lanterns"
+      },
+      "chips": [
+        {
+          "zh": "彩繪神像",
+          "en": "Painted statues"
+        },
+        {
+          "zh": "紅柱與燈籠",
+          "en": "Red pillar & lantern"
+        },
+        {
+          "zh": "供花",
+          "en": "Flowers"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "數十尊著官袍與戰袍的彩色神像並排而坐，背景是紅布幔與紅柱，推測屬於傳統廟宇彩塑的風格特色。",
+        "en": "Dozens of colourful statues in official and martial robes sit in rows against red drapes and a red pillar. Presumed to reflect traditional temple polychrome sculpture."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "上方有金色雕花構件與粉紅燈籠，前景有大型供花。",
+        "en": "Gilded carved brackets and a pink lantern hang above, with a large flower arrangement in the foreground."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測為近現代的彩塑作品。",
+        "en": "Presumably modern-era polychrome sculpture."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    },
+    {
+      "no": 20,
+      "src": 19,
+      "img": "assets/dajia-19-e24b6f01.jpg",
+      "title": {
+        "zh": "神將造像與海浪壁畫",
+        "en": "Guardian Figures before a Wave Mural"
+      },
+      "chips": [
+        {
+          "zh": "神將造像",
+          "en": "Guardian figures"
+        },
+        {
+          "zh": "海浪壁畫",
+          "en": "Wave painting"
+        },
+        {
+          "zh": "木雕牆",
+          "en": "Carved wood wall"
+        }
+      ],
+      "style": {
+        "h": {
+          "zh": "風格",
+          "en": "Style"
+        },
+        "zh": "兩尊裝扮鮮豔的神將造像，一位紅臉黑眉戴帽、胸前有紅色大絨球，另一位橘色臉孔，背後有海浪彩繪，推測屬於廟宇神將造像的風格特色。",
+        "en": "Two vividly dressed guardian figures: one with a red face and black brows in a hat with a big red pom-pom, the other orange-faced, before a painted sea-wave. Presumed to reflect temple guardian-figure characteristics."
+      },
+      "feat": {
+        "h": {
+          "zh": "特色",
+          "en": "Features"
+        },
+        "zh": "旁邊是深色雕花木牆與小神像，色彩很強烈。",
+        "en": "Dark carved timber and small deity figures stand beside them; the colours are intense."
+      },
+      "era": {
+        "h": {
+          "zh": "年代",
+          "en": "Era"
+        },
+        "zh": "推測為近現代製作。",
+        "en": "Presumably made in the modern era."
+      },
+      "note": {
+        "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
+        "en": "Text is based on what is visible in the photo; style and date are presumed."
+      }
+    }
   ]
- },
- "photos": [
-  {
-   "no": 1,
-   "src": 15,
-   "img": "assets/dajia-15-b2d6051b.jpg",
-   "title": {
-    "zh": "黃褐面磚與捲草浮雕的老街屋",
-    "en": "A Shophouse with Brown Tiles and Scrollwork"
-   },
-   "chips": [
-    {
-     "zh": "巴洛克裝飾",
-     "en": "Baroque ornament"
-    },
-    {
-     "zh": "面磚立面",
-     "en": "Tiled façade"
-    },
-    {
-     "zh": "上老下新",
-     "en": "Old above, new below"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "立面裝飾帶有巴洛克色彩：女兒牆中央是圓形徽飾與左右展開的捲草渦形浮雕，上方有一條菱形格紋帶。推測屬於『西洋仿巴洛克／辰野式立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "The façade carries Baroque-flavoured ornament: a round emblem at the centre of the parapet flanked by spreading scroll reliefs, with a diamond-lattice band above. Presumed to pair a Western-style Baroque Revival / Tatsuno-influenced façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "二樓以黃褐色面磚貼面，三扇直欄窗並排，下方是雕飾欄杆的陽台；一樓被現代手機通訊行招牌遮住，是大甲街屋「上老下新」的典型樣貌。",
-    "en": "The upper floor is clad in yellow-brown tiles with three tall windows in a row above a decorated balustrade balcony. The ground floor is hidden behind a modern phone-shop sign — the typical “old above, new below” look of Dajia shophouses."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期，位於順天路或文武路一帶。",
-    "en": "Likely built during the Japanese colonial era, in the Shuntian / Wenwu Road area."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 2,
-   "src": 16,
-   "img": "assets/dajia-16-b8a184b9.jpg",
-   "title": {
-    "zh": "金池鐘錶行上的雙棟老街屋",
-    "en": "Twin Old Shophouses above a Watch Shop"
-   },
-   "chips": [
-    {
-     "zh": "雙棟並列",
-     "en": "Twin bays"
-    },
-    {
-     "zh": "欄杆陽台",
-     "en": "Balconies"
-    },
-    {
-     "zh": "浮雕女兒牆",
-     "en": "Relief parapet"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "兩棟相連的二層街屋，女兒牆有連續的幾何與花草浮雕帶。推測屬於『西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "Two adjoining two-storey shophouses whose parapets carry continuous bands of geometric and floral relief. Presumed to pair a Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "各棟二樓都有欄杆陽台、木窗與鐵窗，門口貼著紅色春聯；一樓招牌是「金池鐘錶行」與電信行，老立面上疊著現代招牌。",
-    "en": "Each upper floor has a balustrade balcony, timber windows and iron grilles, with red spring couplets by the doors. Ground-floor signs read “金池鐘錶行” (a watch shop) and a telecom store — modern signage laid over old façades."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 3,
-   "src": 2,
-   "img": "assets/dajia-02-2246effb.jpg",
-   "title": {
-    "zh": "圓孔欄杆陽台的老街屋",
-    "en": "A Shophouse with a Round-Hole Balustrade"
-   },
-   "chips": [
-    {
-     "zh": "圓孔欄杆",
-     "en": "Perforated balustrade"
-    },
-    {
-     "zh": "灰褐立面",
-     "en": "Weathered façade"
-    },
-    {
-     "zh": "鐵捲門",
-     "en": "Roller shutter"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "二樓陽台的欄杆由一排圓形與橢圓孔洞組成，下方有橢圓框飾板，立面呈灰褐色水泥質感。推測屬於『簡化的西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "The balcony balustrade is a row of round and oval openings, with an oval-framed panel beneath and a weathered grey-brown cement finish. Presumed to pair a simplified Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "上層有三扇窗與鐵窗，一樓鐵捲門緊閉，騎樓上方有橫向裝飾帶；外牆明顯斑駁，帶著歲月痕跡。",
-    "en": "Three windows with grilles sit above; the ground-floor shutter is down and a decorative band runs over the arcade. The weathered wall shows the marks of time."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 4,
-   "src": 1,
-   "img": "assets/dajia-01-0fe8a128.jpg",
-   "title": {
-    "zh": "「隨意館」的石材騎樓街屋",
-    "en": "Suiyi Guan: a Stone-Faced Arcade Shophouse"
-   },
-   "chips": [
-    {
-     "zh": "橫帶立面",
-     "en": "Banded façade"
-    },
-    {
-     "zh": "騎樓",
-     "en": "Arcade"
-    },
-    {
-     "zh": "菱形飾",
-     "en": "Diamond motif"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "立面以橫帶分層，二樓三扇窗配鐵欄，頂部是欄杆式女兒牆，入口橫匾兩側有菱形飾。推測屬於『簡化的近代洋風立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "The façade is layered in horizontal bands, with three barred windows, a balustrade-style parapet and diamond motifs flanking the entrance lintel. Presumed to pair a simplified modern Western-style façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "入口橫匾寫著「隨意館」，內有暖色燈光，門前停著腳踏車與機車，仍是日常使用中的店面。",
-    "en": "The lintel reads “隨意館”; warm lights glow inside and a bicycle and scooters are parked at the door — still a working shopfront."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於戰前至戰後初期，之後經過整修。",
-    "en": "Likely built between the prewar and early postwar periods, and renovated since."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 5,
-   "src": 7,
-   "img": "assets/dajia-07-5903af08.jpg",
-   "title": {
-    "zh": "「泰集百貨行」與雕飾山牆",
-    "en": "Taiji General Store and its Carved Pediment"
-   },
-   "chips": [
-    {
-     "zh": "雕飾山牆",
-     "en": "Carved pediment"
-    },
-    {
-     "zh": "雜貨店",
-     "en": "General store"
-    },
-    {
-     "zh": "騎樓",
-     "en": "Arcade"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "二樓上方有捲草浮雕的山牆，中間是帶格柵的大窗，下方有長方形框飾。推測屬於『西洋仿巴洛克立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "A pediment with scroll relief crowns the upper floor, above a large grilled window and a rectangular framed panel. Presumed to pair a Western-style Baroque Revival façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "一樓是「泰集百貨行」，貨品堆到門口，紅對聯與藍色招牌讓老立面仍有生活感。",
-    "en": "The ground floor is “泰集百貨行”, a general store whose goods spill to the door; red couplets and a blue sign keep the old façade lively."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 6,
-   "src": 12,
-   "img": "assets/dajia-12-87c72a9d.jpg",
-   "title": {
-    "zh": "「仁泰堂藥房」的欄杆陽台老屋",
-    "en": "Rentaitang Pharmacy under a Balustraded Balcony"
-   },
-   "chips": [
-    {
-     "zh": "欄杆陽台",
-     "en": "Balustrade balcony"
-    },
-    {
-     "zh": "傳統藥房",
-     "en": "Traditional pharmacy"
-    },
-    {
-     "zh": "斑駁立面",
-     "en": "Weathered wall"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "灰褐立面上有石欄杆陽台，二樓是紅褐窗框與中央門窗，樸素而斑駁。推測屬於『樸素的日治時期洋風立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "A stone balustrade balcony stands on a weathered grey-brown façade; the upper floor has red-brown window frames and a central door-window. Presumed to pair a plain Japanese-era Western-style façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "一樓黑底金字的「仁泰堂藥房」匾額與門上對聯仍在，呼應藥局進駐老街屋的情況。",
-    "en": "A black board with gold characters reads “仁泰堂藥房”, with couplets on the doors — an example of pharmacies occupying the old shophouses."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 7,
-   "src": 18,
-   "img": "assets/dajia-18-cb500285.jpg",
-   "title": {
-    "zh": "幾何紋女兒牆的診所老樓",
-    "en": "A Clinic Building with a Geometric Parapet"
-   },
-   "chips": [
-    {
-     "zh": "幾何紋帶",
-     "en": "Geometric band"
-    },
-    {
-     "zh": "拱形窗",
-     "en": "Arched windows"
-    },
-    {
-     "zh": "壁柱分隔",
-     "en": "Pilaster divider"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "長形二層立面，女兒牆是連續的幾何回紋帶，中央壁柱把立面分成兩半，五扇窗帶鐵窗花。推測屬於『帶幾何紋飾的西洋式洗石子立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "A long two-storey façade with a continuous geometric fret parapet, a central pilaster dividing it in two, and five windows with ornamental grilles. Presumed to pair a Western-style washed-terrazzo façade decorated with geometric ornament with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "右側直立招牌寫著「…診所」，一樓鐵捲門下的騎樓前停了一輛白車，仍有醫療空間使用。",
-    "en": "A vertical sign on the right reads “…診所” (clinic), and a white car is parked in front of the arcade below the shutters — still in medical use."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 8,
-   "src": 6,
-   "img": "assets/dajia-06-52ab4208.jpg",
-   "title": {
-    "zh": "手搖飲與農會進駐的並列老樓",
-    "en": "Bubble-Tea Shop and Farmers' Association Side by Side"
-   },
-   "chips": [
-    {
-     "zh": "並列三層樓",
-     "en": "Adjoining 3-storey"
-    },
-    {
-     "zh": "小鐘飾",
-     "en": "Pediment clock"
-    },
-    {
-     "zh": "再利用",
-     "en": "Adaptive reuse"
-    },
-    {
-     "zh": "和洋式",
-     "en": "Wayō hybrid"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "左棟深褐、右棟灰綠，三層立面窗格規整，右棟頂部山牆中央有小圓鐘飾。推測屬於『西洋仿巴洛克／辰野式立面』搭配『台灣閩南／華南傳統帶亭仔腳的店屋格局』（台灣傳統上常說成和洋式風格）。",
-    "en": "The left block is dark brown and the right grey-green; both have three storeys of regular windows, and the right one carries a small round clock at the pediment. Presumed to pair a Western-style Baroque Revival / Tatsuno-influenced façade with a traditional Taiwanese Minnan / southern Chinese arcade shophouse layout (traditionally referred to in Taiwan as Wayō, or Japanese-Western, style)."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "左棟一樓是手搖飲店 Mr. Wish，右棟招牌寫「大甲區農會」，正是日治街屋被當代商業與農會再利用的例子。",
-    "en": "A Mr. Wish drink shop occupies the left ground floor, and a sign reads “大甲區農會” (Dajia Farmers' Association) on the right — old buildings reused by commerce and the association."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於日治時期至戰後初期。",
-    "en": "Likely built between the Japanese colonial era and the early postwar years."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 9,
-   "src": 4,
-   "img": "assets/dajia-04-32859411.jpg",
-   "title": {
-    "zh": "石材立面的裕珍馨轉角大樓",
-    "en": "The Stone-Clad Corner Building of Yuzhenxin"
-   },
-   "chips": [
-    {
-     "zh": "轉角大樓",
-     "en": "Corner block"
-    },
-    {
-     "zh": "圓弧山牆",
-     "en": "Arched pediment"
-    },
-    {
-     "zh": "石雕浮雕",
-     "en": "Stone relief"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "米色石材立面、圓弧形頂飾、窗下花草浮雕與一樓拱窗，推測屬於新古典與仿巴洛克的風格特色。",
-    "en": "Cream stone cladding, a rounded crown, floral reliefs under the windows and arched ground-floor windows. Presumed to reflect Neoclassical and Baroque Revival characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "正面中央的直式匾飾寫著「裕珍馨」，並有龍紋與圓形徽飾；柱基還有人物浮雕。",
-    "en": "A vertical panel at the centre reads “裕珍馨” with dragon motifs and a round emblem; figure reliefs sit at the pier bases."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "外觀較新，推測為戰後重建的建築。",
-    "en": "Its relatively fresh look suggests a postwar rebuilding."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 10,
-   "src": 20,
-   "img": "assets/dajia-20-e71f6f5b.jpg",
-   "title": {
-    "zh": "遮陽格柵的萬金馨大樓",
-    "en": "The Wanjinxin Building with Vertical Sun Fins"
-   },
-   "chips": [
-    {
-     "zh": "垂直格柵",
-     "en": "Vertical fins"
-    },
-    {
-     "zh": "現代主義",
-     "en": "Modernist"
-    },
-    {
-     "zh": "紅色大招牌",
-     "en": "Red banner"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "外牆是密集的垂直混凝土格柵，推測屬於戰後現代主義的風格特色。",
-    "en": "The front is a dense screen of vertical concrete fins. Presumed to reflect post-war Modernist characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "左側紅色大招牌寫著「萬金馨」，並印有「創立於1952年」等字樣；招牌上的年份是商家自述，並非建物年代。",
-    "en": "A big red banner reads “萬金馨” and states “創立於1952年” (founded 1952). That date is the shop's own claim, not the building's age."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於戰後，約 20 世紀中期以後。",
-    "en": "Likely built after the war, from the mid-20th century onward."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 11,
-   "src": 5,
-   "img": "assets/dajia-05-4133254a.jpg",
-   "title": {
-    "zh": "尖塔與哥德式尖拱窗的長形建築",
-    "en": "A Long Building with a Spire and Gothic Windows"
-   },
-   "chips": [
-    {
-     "zh": "尖塔",
-     "en": "Spire"
-    },
-    {
-     "zh": "尖拱窗",
-     "en": "Pointed arches"
-    },
-    {
-     "zh": "拱形騎樓",
-     "en": "Arched arcade"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "灰褐色立面有尖拱窗、鋸齒狀女兒牆與高聳尖塔，推測屬於哥德復興的風格特色。",
-    "en": "A grey-brown façade with pointed-arch windows, a crenellated parapet and a tall spire. Presumed to reflect Gothic Revival characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "一樓是連續拱形騎樓，前方有紅綠燈與行人；塔頂似有十字架，整體像一座教堂式建築。",
-    "en": "A continuous arched arcade runs along the ground floor beside a traffic light; a cross seems to top the spire, giving the whole a church-like presence."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於戰後，約 20 世紀中期以後。",
-    "en": "Likely built after the war, from the mid-20th century onward."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 12,
-   "src": 17,
-   "img": "assets/dajia-17-c8bdbeca.jpg",
-   "title": {
-    "zh": "「海線人文館」彩繪牆",
-    "en": "The “Coastal Line Humanities Hall” Mural"
-   },
-   "chips": [
-    {
-     "zh": "壁畫",
-     "en": "Mural"
-    },
-    {
-     "zh": "海鳥與船",
-     "en": "Birds and boat"
-    },
-    {
-     "zh": "當代街景",
-     "en": "Contemporary"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "高樓側牆的大型壁畫，以天藍底色畫出海鳥、月亮與一艘裝飾華麗的船，屬當代彩繪。",
-    "en": "A large mural on a tall building's side wall: a sky-blue ground with seabirds, a moon and an ornately decorated boat — contemporary wall painting."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "壁畫上寫著「海線人文館」，下方是便利商店與店面招牌，把文化主題帶進日常街景。",
-    "en": "The mural reads “海線人文館” (Coastal Line Humanities Hall), above ordinary shopfronts — bringing a cultural theme into the everyday streetscape."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測為近年完成的作品。",
-    "en": "Presumably a recent work."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 13,
-   "src": 8,
-   "img": "assets/dajia-08-72f57c40.jpg",
-   "title": {
-    "zh": "三個山形屋頂的站前路口",
-    "en": "A Crossing before a Three-Gabled Building"
-   },
-   "chips": [
-    {
-     "zh": "三山形屋頂",
-     "en": "Triple gables"
-    },
-    {
-     "zh": "路口",
-     "en": "Intersection"
-    },
-    {
-     "zh": "計程車",
-     "en": "Taxis"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "白色低矮建築的屋頂排成三個山形，樹木與計程車在前，風格簡潔，推測屬於戰後現代風格特色。",
-    "en": "A low white building whose roofline forms three gables, with trees and taxis in front. Presumed to reflect a simple postwar modern style."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "建築上寫著「大甲」與英文「Dajia St…」字樣，左側有紅色小屋頂的塔狀結構，推測是大甲火車站前的路口。",
-    "en": "The building reads “大甲” and “Dajia St…”, with a small red-roofed tower-like structure on the left — presumably the crossing in front of Dajia Station."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測為戰後興建或改建。",
-    "en": "Likely built or rebuilt in the postwar era."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 14,
-   "src": 3,
-   "img": "assets/dajia-03-2aa7e51d.jpg",
-   "title": {
-    "zh": "石造牌坊與木柵欄",
-    "en": "A Stone Memorial Archway behind a Timber Fence"
-   },
-   "chips": [
-    {
-     "zh": "石牌坊",
-     "en": "Stone archway"
-    },
-    {
-     "zh": "翹簷",
-     "en": "Upturned eaves"
-    },
-    {
-     "zh": "木柵欄",
-     "en": "Timber fence"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "傳統石造牌坊，屋簷兩端上翹，上方立有一塊刻字的匾額石，前方圍著木柵欄保護，推測屬於清代傳統牌坊的風格特色。",
-    "en": "A traditional stone archway with upturned eaves and an inscribed tablet on top, protected by a timber fence. Presumed to reflect Qing-dynasty memorial-arch characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "牌坊後方有紅瓦小屋頂與雜亂的現代樓房，新舊並存；推測是大甲的貞節牌坊。",
-    "en": "A small red-tiled roof and modern buildings stand behind it — old beside new. It is presumably Dajia's Chastity Archway (貞節牌坊)."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測建於清代。",
-    "en": "Likely built in the Qing dynasty."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 15,
-   "src": 10,
-   "img": "assets/dajia-10-7cc0eb81.jpg",
-   "title": {
-    "zh": "鎮瀾宮正殿外觀",
-    "en": "The Front of Jenn Lann Temple"
-   },
-   "chips": [
-    {
-     "zh": "多重屋頂",
-     "en": "Tiered roofs"
-    },
-    {
-     "zh": "剪黏裝飾",
-     "en": "Ceramic ornament"
-    },
-    {
-     "zh": "石龍柱",
-     "en": "Stone columns"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "典型台灣傳統廟宇：多重屋頂疊起，屋脊上滿是彩色人物與龍的裝飾，石柱支撐殿前，推測屬於閩南系傳統寺廟的風格特色。",
-    "en": "A classic Taiwanese temple: tiered roofs stacked high, ridges crowded with colourful figures and dragons, and stone columns holding the porch. Presumed to reflect southern Fujianese temple characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "寬角度拍攝，前方石階與廣場開闊，人們在殿前走動；屋脊的彩色裝飾推測為剪黏或交趾陶工藝。",
-    "en": "Shot wide, with open steps and forecourt where people walk. The colourful ridge decorations presumably use cut-and-paste ceramic or Koji ware."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測歷經多次重修，目前樣貌以近現代為主。",
-    "en": "Presumably rebuilt several times; its present look is largely modern."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 16,
-   "src": 9,
-   "img": "assets/dajia-09-77f677d1.jpg",
-   "title": {
-    "zh": "「護國庇民」匾額與龍柱",
-    "en": "The “Protect the Nation, Shelter the People” Plaque"
-   },
-   "chips": [
-    {
-     "zh": "金漆匾額",
-     "en": "Gilded plaque"
-    },
-    {
-     "zh": "龍柱",
-     "en": "Dragon columns"
-    },
-    {
-     "zh": "紅燈籠",
-     "en": "Red lanterns"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "殿內滿是金漆木雕與彩繪，紅色柱子貼著金字對聯，石柱雕有盤龍，推測屬於閩南系傳統廟宇的風格特色。",
-    "en": "The hall is filled with gilded carving and painting; red columns bear gold couplets and a stone column is carved with a coiling dragon. Presumed to reflect southern Fujianese temple characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "高掛的金框匾額寫著「護國庇民」，下方香案前有信眾與工作人員，兩盞紅燈籠垂在匾額旁。",
-    "en": "A gold-framed plaque reads “護國庇民”; devotees and staff stand by the incense table below, with red lanterns hanging beside it."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "匾額與木雕推測為歷代敬獻或重修之作。",
-    "en": "The plaque and carvings were presumably offered or restored over successive generations."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 17,
-   "src": 13,
-   "img": "assets/dajia-13-9371ba80.jpg",
-   "title": {
-    "zh": "金漆木雕神龕與供花",
-    "en": "A Gilded Carved Shrine with Flower Offerings"
-   },
-   "chips": [
-    {
-     "zh": "金漆木雕",
-     "en": "Gilded carving"
-    },
-    {
-     "zh": "神龕",
-     "en": "Shrine"
-    },
-    {
-     "zh": "供花",
-     "en": "Flowers"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "神龕後方滿是層層鏤刻的金漆木雕，前方有身著華麗服飾的神像與紅色蠟燭，推測屬於傳統寺廟木雕的風格特色。",
-    "en": "Layered gilded openwork carving fills the back of the shrine, with richly robed deity figures and red candles in front. Presumed to reflect traditional temple woodcarving."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "兩側鮮豔的供花把暗色木雕襯得更亮；畫面裡有一位信眾的頭頂，帶出參拜的現場感。",
-    "en": "Bright flower offerings on both sides light up the dark carving, and a worshipper's head in the foreground adds a sense of the moment."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "木雕推測為傳統工匠之作，歷經修補保存。",
-    "en": "The carving is presumably by traditional craftsmen, kept up through repairs."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 18,
-   "src": 14,
-   "img": "assets/dajia-14-a7fd39cc.jpg",
-   "title": {
-    "zh": "一排彩繪神像與紅燈籠",
-    "en": "A Row of Painted Statues and Red Lanterns"
-   },
-   "chips": [
-    {
-     "zh": "彩繪神像",
-     "en": "Painted statues"
-    },
-    {
-     "zh": "紅柱與燈籠",
-     "en": "Red pillar & lantern"
-    },
-    {
-     "zh": "供花",
-     "en": "Flowers"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "數十尊著官袍與戰袍的彩色神像並排而坐，背景是紅布幔與紅柱，推測屬於傳統廟宇彩塑的風格特色。",
-    "en": "Dozens of colourful statues in official and martial robes sit in rows against red drapes and a red pillar. Presumed to reflect traditional temple polychrome sculpture."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "上方有金色雕花構件與粉紅燈籠，前景有大型供花。",
-    "en": "Gilded carved brackets and a pink lantern hang above, with a large flower arrangement in the foreground."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測為近現代的彩塑作品。",
-    "en": "Presumably modern-era polychrome sculpture."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 19,
-   "src": 19,
-   "img": "assets/dajia-19-e24b6f01.jpg",
-   "title": {
-    "zh": "神將造像與海浪壁畫",
-    "en": "Guardian Figures before a Wave Mural"
-   },
-   "chips": [
-    {
-     "zh": "神將造像",
-     "en": "Guardian figures"
-    },
-    {
-     "zh": "海浪壁畫",
-     "en": "Wave painting"
-    },
-    {
-     "zh": "木雕牆",
-     "en": "Carved wood wall"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "兩尊裝扮鮮豔的神將造像，一位紅臉黑眉戴帽、胸前有紅色大絨球，另一位橘色臉孔，背後有海浪彩繪，推測屬於廟宇神將造像的風格特色。",
-    "en": "Two vividly dressed guardian figures: one with a red face and black brows in a hat with a big red pom-pom, the other orange-faced, before a painted sea-wave. Presumed to reflect temple guardian-figure characteristics."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "旁邊是深色雕花木牆與小神像，色彩很強烈。",
-    "en": "Dark carved timber and small deity figures stand beside them; the colours are intense."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "推測為近現代製作。",
-    "en": "Presumably made in the modern era."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  },
-  {
-   "no": 20,
-   "src": 11,
-   "img": "assets/dajia-11-878d5be8.jpg",
-   "title": {
-    "zh": "立勛在大甲街頭自拍",
-    "en": "A Selfie on a Dajia Street"
-   },
-   "chips": [
-    {
-     "zh": "自拍",
-     "en": "Selfie"
-    },
-    {
-     "zh": "街景",
-     "en": "Street scene"
-    },
-    {
-     "zh": "藍天",
-     "en": "Blue sky"
-    }
-   ],
-   "style": {
-    "h": {
-     "zh": "風格",
-     "en": "Style"
-    },
-    "zh": "這是立勛的自拍照：戴眼鏡微笑，穿淺藍上衣，背後是大甲的街道、招牌與停滿的機車。",
-    "en": "The owner's selfie: smiling in glasses and a light-blue top, with a Dajia street, signs and parked scooters behind him."
-   },
-   "feat": {
-    "h": {
-     "zh": "特色",
-     "en": "Features"
-    },
-    "zh": "晴朗藍天下，兩側是各式招牌與樓房，右側路口有綠色斑馬線標示。",
-    "en": "Under a clear blue sky, shop signs and buildings line both sides, with a green-marked crossing on the right."
-   },
-   "era": {
-    "h": {
-     "zh": "年代",
-     "en": "Era"
-    },
-    "zh": "攝於這趟大甲街屋之行。",
-    "en": "Taken on this walk through Dajia's shophouse streets."
-   },
-   "note": {
-    "zh": "說明依照片可見細節撰寫，風格與年代為推測。",
-    "en": "Text is based on what is visible in the photo; style and date are presumed."
-   }
-  }
- ]
 }
